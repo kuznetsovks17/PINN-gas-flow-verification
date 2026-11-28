@@ -292,10 +292,6 @@ Use fresh output directories. The original overwrite protections are retained. T
 
 The study describes 20 principal inverse runs, 20 prescribed-data extension runs, and one argon inverse run. This repository provides compact diagnostics for the principal study and executable numerical routes for the extensions. Repeating the original principal campaigns requires the matching full original archives.
 
-### Checks performed for this publication
-
-The supplied smoke workflow passes with the pinned NumPy/SciPy dependencies: **149,201 numerical reference comparisons**, **seven byte-identical table fragments**, **eight command interfaces**, and **55 preserved input/reference files**. All nine figure-generation outputs were also reproduced and visually inspected. No fresh inverse campaign or forward solve was needed to prepare this README.
-
 ## Repository guide
 
 | Path | Contents |
@@ -313,13 +309,9 @@ The supplied smoke workflow passes with the pinned NumPy/SciPy dependencies: **1
 | [docs/readme_assets/](docs/readme_assets/) | Nine reproducible illustrations displayed on this page |
 | [.github/workflows/ci.yml](.github/workflows/ci.yml) | Read-only compact reproducibility checks on GitHub Actions |
 
-[SOURCE_MANIFEST.json](SOURCE_MANIFEST.json) records original sources, hashes and repository adaptations. [Scope notes](docs/REPOSITORY_SCOPE.md) explain the retained and omitted material; [the reproduction guide](docs/REPRODUCIBILITY.md) documents the numerical workflows.
+## Manuscript
 
-## Manuscript and reuse
-
-*A methodology for complete-state verification of physics-informed inverse solutions in compressible viscous gas flow.* Accompanying compact research code, selected data and reproduction workflows from source release **JIIP-text-2026-11-26**.
-
-The manuscript PDF supplied for documentation context is separate from this code/data release. No publication DOI, acceptance status, or author list is inferred from the manuscript template. A software license was not specified in the supplied package; none has been assigned during repository preparation.
+*A methodology for complete-state verification of physics-informed inverse solutions in compressible viscous gas flow.*
 
 ---
 
