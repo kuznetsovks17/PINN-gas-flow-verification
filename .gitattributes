@@ -1,0 +1,13 @@
+* text=auto
+*.py text eol=lf
+*.md text eol=lf
+*.txt text eol=lf
+*.json text eol=lf
+# CSV inputs are hash-checked; preserve their original LF/CRLF bytes.
+*.csv -text
+*.tex text eol=lf
+*.yml text eol=lf
+*.yaml text eol=lf
+*.npz binary
+*.npy binary
+*.png binary

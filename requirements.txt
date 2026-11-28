@@ -1,0 +1,4 @@
+-r requirements-core.txt
+# Plotting versions used to validate this curated repository.
+matplotlib==3.10.8
+pandas==2.2.3

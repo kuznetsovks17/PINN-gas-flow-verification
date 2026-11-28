@@ -1,0 +1,132 @@
+{
+  "analysis": "FEM paired-response comparison with unchanged controls",
+  "analysis_version": 1,
+  "scope": {
+    "operation": "Postprocessing of existing full-precision paired-response records",
+    "new_training_runs": 0,
+    "new_forward_solves": 0
+  },
+  "input": {
+    "path": "verification_diagnostics/results/paired_response_per_run.csv",
+    "sha256": "d9964aadec462eb45cd8be87c39740864d1b85bd3f7f7c0d7c71595a6526019a",
+    "total_rows": 20,
+    "selected_solver": "FEM",
+    "selected_rows": 10
+  },
+  "unchanged_control_baseline": {
+    "reason": "Only the desired target changes; retaining each original control pair leaves its forward temperature unchanged.",
+    "response_RMS_K": 0.0,
+    "target_increment_RMS_K": 0.12862500000005028,
+    "pattern_error_RMS_K": 0.12862500000005028,
+    "eta": 1.0,
+    "eta_squared": 1.0
+  },
+  "FEM_summary": {
+    "n": 10,
+    "mean_eta": 0.8683065137105986,
+    "sample_sd_eta": 0.4121943993561499,
+    "mean_eta_squared": 0.9068700023267734,
+    "mean_eta_squared_from_sample_moments": 0.9068700023267734,
+    "mean_squared_pattern_error_reduction_percent": 9.31299976732266,
+    "counts": {
+      "improved": 8,
+      "equal": 0,
+      "worsened": 2
+    },
+    "seeds_by_outcome": {
+      "improved": [
+        150001,
+        151001,
+        152001,
+        153001,
+        154001,
+        155001,
+        156001,
+        157001
+      ],
+      "equal": [],
+      "worsened": [
+        158001,
+        159001
+      ]
+    }
+  },
+  "formulas": {
+    "eta": "RMS(response increment - target increment) / RMS(target increment)",
+    "unchanged_control_eta": "RMS(0 - target increment) / RMS(target increment) = 1",
+    "sample_moment_identity": "mean(eta^2) = mean(eta)^2 + (n-1)/n * sample_sd(eta)^2",
+    "reduction_percent": "100 * (1 - mean(eta^2))"
+  },
+  "per_run": [
+    {
+      "seed": 150001,
+      "eta": 0.7811807289758791,
+      "eta_squared": 0.6102433313232859,
+      "squared_pattern_error_reduction_percent": 38.97566686767141,
+      "comparison_with_unchanged_controls": "improved"
+    },
+    {
+      "seed": 151001,
+      "eta": 0.5668619649051996,
+      "eta_squared": 0.32133248725618374,
+      "squared_pattern_error_reduction_percent": 67.86675127438161,
+      "comparison_with_unchanged_controls": "improved"
+    },
+    {
+      "seed": 152001,
+      "eta": 0.7089704480195107,
+      "eta_squared": 0.5026390961649857,
+      "squared_pattern_error_reduction_percent": 49.73609038350143,
+      "comparison_with_unchanged_controls": "improved"
+    },
+    {
+      "seed": 153001,
+      "eta": 0.5810241142230989,
+      "eta_squared": 0.33758902130873664,
+      "squared_pattern_error_reduction_percent": 66.24109786912634,
+      "comparison_with_unchanged_controls": "improved"
+    },
+    {
+      "seed": 154001,
+      "eta": 0.9588829000787599,
+      "eta_squared": 0.919456416063453,
+      "squared_pattern_error_reduction_percent": 8.054358393654704,
+      "comparison_with_unchanged_controls": "improved"
+    },
+    {
+      "seed": 155001,
+      "eta": 0.9961604901530611,
+      "eta_squared": 0.9923357221419868,
+      "squared_pattern_error_reduction_percent": 0.7664277858013158,
+      "comparison_with_unchanged_controls": "improved"
+    },
+    {
+      "seed": 156001,
+      "eta": 0.5581614622160873,
+      "eta_squared": 0.31154421790320064,
+      "squared_pattern_error_reduction_percent": 68.84557820967994,
+      "comparison_with_unchanged_controls": "improved"
+    },
+    {
+      "seed": 157001,
+      "eta": 0.5606270117994492,
+      "eta_squared": 0.3143026463591797,
+      "squared_pattern_error_reduction_percent": 68.56973536408204,
+      "comparison_with_unchanged_controls": "improved"
+    },
+    {
+      "seed": 158001,
+      "eta": 1.901082183647308,
+      "eta_squared": 3.6141134689812167,
+      "squared_pattern_error_reduction_percent": -261.4113468981217,
+      "comparison_with_unchanged_controls": "worsened"
+    },
+    {
+      "seed": 159001,
+      "eta": 1.0701138330876327,
+      "eta_squared": 1.145143615765506,
+      "squared_pattern_error_reduction_percent": -14.514361576550595,
+      "comparison_with_unchanged_controls": "worsened"
+    }
+  ]
+}

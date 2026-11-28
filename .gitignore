@@ -1,0 +1,34 @@
+# Python environments and caches
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+
+# Generated analyses, figures, tables, and expensive solver outputs
+/build/
+/runs/
+/external_data/
+*.log
+*.tmp
+*.bak
+*.zip
+
+# Local editor/OS files and credentials
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+.env
+.env.*
+*.pem
+*.key
+
+# Essential NPZ/NPY/CSV/JSON inputs are intentionally tracked.
+
+# Manuscript supplied as documentation context; the compact release is code/data.
+/JIIP_manuscript.pdf

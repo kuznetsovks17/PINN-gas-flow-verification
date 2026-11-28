@@ -1,0 +1,170 @@
+{
+  "purpose": "Restyled complete-state profiles with accepted dense 201-point wall sampling",
+  "new_forward_solves": 0,
+  "new_training": 0,
+  "new_statistics": false,
+  "neural_postprocessing": "Direct evaluation of saved weights on the wall coordinates used by the accepted profile figure",
+  "selection": "Prespecified first seed and last available quadrature time <=0.5",
+  "seed": 150001,
+  "tau_exact": 0.49718245836551855,
+  "t_seconds": 0.0018442971088615872,
+  "X_phys_m": 1.3765753615509804,
+  "T_phys_s": 0.003709497545276823,
+  "ell_left_dimensionless": 2.402943130437406e-08,
+  "ell_right_dimensionless": 6.770713038532898e-08,
+  "dimensional_scales": {
+    "density": 2.0,
+    "velocity": 371.09483016203285,
+    "temperature": 343.0
+  },
+  "region_counts": {
+    "domain": 192,
+    "left_core": 201,
+    "right_core": 201
+  },
+  "region_limits_display": {
+    "domain": [
+      0.0,
+      1.0
+    ],
+    "left_core": [
+      0.0,
+      0.26462658468546535
+    ],
+    "right_core": [
+      0.0,
+      0.7456317399181089
+    ]
+  },
+  "whole_domain_sampling": "192 original quadrature points, unchanged; no exact endpoints",
+  "wall_sampling": "201 equally spaced stationary-coordinate points on [0,8], including the wall and outer core edge",
+  "quadrature": {
+    "source": "original_workspace/revision_work/full_state/results/evaluation_quadrature.npz",
+    "sha256": "a0c14852c045aa195f48da85539adae23bcf8c84f650c1de2139b42f777707c9"
+  },
+  "source_provenance": {
+    "source": "original_workspace/revision_work/full_state/results/provenance.json",
+    "sha256": "8eb7989338179e3026ce0572a60d8fa93163078cbce4074833d803a00e7caf0c"
+  },
+  "model_code": {
+    "source": "original_workspace/review_inputs/JIIP_reproducibility/analytic-B/code/model_fast.py",
+    "sha256": "60fdadd73e89aceaf10d847a81664d3397e769936a2ad8536355d87483d7249d"
+  },
+  "model_dependency": {
+    "source": "original_workspace/review_inputs/JIIP_reproducibility/analytic-B/code/pinn_ad.py",
+    "sha256": "6b232cd1f64281ec47824c1290ac12f2f1c38fc9a33dd86500ddf12c40e64b14"
+  },
+  "cases": [
+    {
+      "case": "A",
+      "seed": 150001,
+      "cached_fields": {
+        "source": "original_workspace/revision_work/full_state/results/fields/A_seed_150001.npz",
+        "sha256": "337a5da67673476f09d19ac6fcd4a2e6005b1b1fe1e659a9e18f3ff2a1f29ce7"
+      },
+      "model_config": {
+        "source": "original_workspace/review_inputs/JIIP_reproducibility/archived-study/experiments/convergence_revision/results/A_original/seed_150001/model.json",
+        "sha256": "0958b6edfbdc0b68b8b4375d93af05726cfd344cd507eb391ec03a2a0e94fda4"
+      },
+      "weights": {
+        "source": "original_workspace/review_inputs/JIIP_reproducibility/archived-study/experiments/convergence_revision/results/A_original/seed_150001/weights.npz",
+        "sha256": "e04c275781247eeb648f5dcde49799938b427311288655940451a04a1e09ab77"
+      },
+      "fem_trajectory": {
+        "source": "original_workspace/review_inputs/JIIP_reproducibility/archived-study/experiments/convergence_revision/results/A_original/seed_150001/fem_replay.npz",
+        "sha256": "247a4372263618ab255172913d72b865f4f392e50283953605c921ce22a20409"
+      },
+      "frozen_controls": {
+        "source": "original_workspace/review_inputs/JIIP_reproducibility/archived-study/experiments/convergence_revision/results/A_original/seed_150001/frozen_controls.npz",
+        "sha256": "87f284049bbd86a21145b5516d9d8f37d8350d10f6f6dbe8b4f6715318f08408"
+      },
+      "temperature_target": {
+        "source": "original_workspace/review_inputs/JIIP_reproducibility/archived-study/experiments/case_a/a_reference_1344_800.npz",
+        "sha256": "fb51f65677eaf7af71fd52b4cd29ab104bc5ab16b2c239fb8e0934bd0ad4601a"
+      },
+      "cached_target": {
+        "source": "original_workspace/review_inputs/JIIP_reproducibility/archived-study/experiments/convergence_revision/results/A_original/temperature_evaluation_quadrature.npz",
+        "sha256": "653b93d14e79fb9d76a819c0932bc77fa46380ac0b2d5fcda03fb5529d1811d7"
+      },
+      "overlap_validation": {
+        "points": 192,
+        "old_core_points_per_wall": 20,
+        "maximum_absolute_differences": {
+          "neural_max_abs_dimensionless": 2.220446049250313e-16,
+          "fem_max_abs_dimensionless": 0.0,
+          "target_max_abs_dimensionless": 0.0
+        },
+        "tolerance_dimensionless": 2e-13
+      },
+      "pdf": "figures/state_profiles_A.pdf",
+      "png": "figures/state_profiles_A.png"
+    },
+    {
+      "case": "B",
+      "seed": 150001,
+      "cached_fields": {
+        "source": "original_workspace/revision_work/full_state/results/fields/B_seed_150001.npz",
+        "sha256": "a8148b9029352662d8a661db45e38b485391f57660fd9930a7be6c84cafe08e3"
+      },
+      "model_config": {
+        "source": "original_workspace/review_inputs/JIIP_reproducibility/analytic-B/results/configuration.json",
+        "sha256": "9e76db13685f53f166426de8b8a948ae5d96f8ef3cc66da4099de1e7784a604e"
+      },
+      "weights": {
+        "source": "original_workspace/review_inputs/JIIP_reproducibility/analytic-B/results/seed_150001/weights.npz",
+        "sha256": "88e7e300be5e67225bccdd88d59aa39ee29fc9410561ec740607321b3f019d86"
+      },
+      "fem_trajectory": {
+        "source": "original_workspace/review_inputs/JIIP_reproducibility/analytic-B/results/seed_150001/fem_replay.npz",
+        "sha256": "81f6f44e62a23ffce9c4306aeae86d3324142cd3f59dd580a410f6927db4adec"
+      },
+      "frozen_controls": {
+        "source": "original_workspace/review_inputs/JIIP_reproducibility/analytic-B/results/seed_150001/frozen_controls.npz",
+        "sha256": "25143f4dfcda284f83b7dca0bbc9cd21fbdb87449a5f0981f452925c448eaeca"
+      },
+      "temperature_target": {
+        "source": "original_workspace/review_inputs/JIIP_reproducibility/analytic-B/code/target_profile.py",
+        "sha256": "959a5fe336986b1af515905f35f9340dbef1b7cf40afa89bb3389c8132c71893"
+      },
+      "cached_target": {
+        "source": "original_workspace/review_inputs/JIIP_reproducibility/analytic-B/results/temperature_evaluation_quadrature.npz",
+        "sha256": "c24dce3afc8204117b1c1c7137534f4b0d99a9f653ac6dd43fc331b96eafee98"
+      },
+      "overlap_validation": {
+        "points": 192,
+        "old_core_points_per_wall": 20,
+        "maximum_absolute_differences": {
+          "neural_max_abs_dimensionless": 2.220446049250313e-16,
+          "fem_max_abs_dimensionless": 0.0,
+          "target_max_abs_dimensionless": 0.0
+        },
+        "tolerance_dimensionless": 2e-13
+      },
+      "pdf": "figures/state_profiles_B.pdf",
+      "png": "figures/state_profiles_B.png"
+    }
+  ],
+  "style": {
+    "reference": "high_re_fast_solver/high_re_plotting_v11.py and presentation separate-field charts",
+    "field_colors": {
+      "density": "#16803b",
+      "velocity": "#d62728",
+      "temperature": "#185adb"
+    },
+    "pinn": "solid",
+    "fem": "dashed; field colour multiplied by .58",
+    "temperature_target": "near-black dotted line with narrow white halo; temperature panels only",
+    "font_min_pt": 9.3,
+    "width_in": 7.1,
+    "height_in": 5.9
+  },
+  "representation": "Straight line segments between samples; no smoothing; FEM and case A target use original saved bilinear interpolants",
+  "y_limits": "Independent data ranges padded by 7.5%; wall fields have different baselines and amplitudes",
+  "csv": {
+    "path": "data/state_profile_points.csv",
+    "rows": 3564,
+    "sha256": "096e250ab27b7c6723aa7484a31b59dfc1e9c3de4993f046aef7d5e5da7e3683"
+  },
+  "script_sha256": "deec0bc706b23826fddaf2e705cf8248f636e113a25e330cdbe59de147c2fe96",
+  "csv_only_render_command": "python scripts/plot_state_profiles.py --from-csv data/state_profile_points.csv --output ."
+}

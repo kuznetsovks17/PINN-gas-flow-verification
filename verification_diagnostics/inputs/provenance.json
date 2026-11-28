@@ -1,0 +1,1117 @@
+{
+  "source_roots": {
+    "original_archive": "Explicit --archive argument",
+    "full_state": "Explicit --full-state argument",
+    "package": "Explicit --package argument or this module parent"
+  },
+  "source_files": [
+    {
+      "root": "original_archive",
+      "path": "analytic-B/code/model_fast.py",
+      "sha256": "60fdadd73e89aceaf10d847a81664d3397e769936a2ad8536355d87483d7249d",
+      "bytes": 7807
+    },
+    {
+      "root": "original_archive",
+      "path": "analytic-B/code/pinn_ad.py",
+      "sha256": "6b232cd1f64281ec47824c1290ac12f2f1c38fc9a33dd86500ddf12c40e64b14",
+      "bytes": 7329
+    },
+    {
+      "root": "full_state",
+      "path": "evaluation_quadrature.npz",
+      "sha256": "a0c14852c045aa195f48da85539adae23bcf8c84f650c1de2139b42f777707c9",
+      "bytes": 65851
+    },
+    {
+      "root": "original_archive",
+      "path": "archived-study/experiments/convergence_revision/results/A_original/seed_150001/model.json",
+      "sha256": "0958b6edfbdc0b68b8b4375d93af05726cfd344cd507eb391ec03a2a0e94fda4",
+      "bytes": 1905
+    },
+    {
+      "root": "package",
+      "path": "visualization/data/state_profile_points.csv",
+      "sha256": "096e250ab27b7c6723aa7484a31b59dfc1e9c3de4993f046aef7d5e5da7e3683",
+      "bytes": 787479
+    },
+    {
+      "root": "original_archive",
+      "path": "archived-study/experiments/convergence_revision/results/A_original/configuration.json",
+      "sha256": "4e8e8c496625cfe7a8593eeeade48ad8b8a2eb70cfea8dfb582720c23b9bd3bf",
+      "bytes": 4519
+    },
+    {
+      "root": "original_archive",
+      "path": "archived-study/experiments/convergence_revision/results/A_original/temperature_evaluation_quadrature.npz",
+      "sha256": "653b93d14e79fb9d76a819c0932bc77fa46380ac0b2d5fcda03fb5529d1811d7",
+      "bytes": 218256
+    },
+    {
+      "root": "original_archive",
+      "path": "archived-study/experiments/convergence_revision/results/A_original/seed_150001/weights.npz",
+      "sha256": "e04c275781247eeb648f5dcde49799938b427311288655940451a04a1e09ab77",
+      "bytes": 35186
+    },
+    {
+      "root": "original_archive",
+      "path": "archived-study/experiments/convergence_revision/results/A_original/seed_150001/fem_replay.npz",
+      "sha256": "247a4372263618ab255172913d72b865f4f392e50283953605c921ce22a20409",
+      "bytes": 541905
+    },
+    {
+      "root": "original_archive",
+      "path": "archived-study/experiments/convergence_revision/results/A_original/seed_150001/fem_replay.json",
+      "sha256": "d2610a2918fb0e188d511e5f3677e3ebcb126031e5d38084887f94e2339bed37",
+      "bytes": 1249
+    },
+    {
+      "root": "original_archive",
+      "path": "archived-study/experiments/convergence_revision/results/A_original/seed_150001/result.json",
+      "sha256": "0cad1fd3442f1acd0cabff5a19f78dc9ae72a4aee10ee6b65b0b8a8feab40121",
+      "bytes": 2181
+    },
+    {
+      "root": "original_archive",
+      "path": "archived-study/experiments/convergence_revision/results/A_original/seed_150001/frozen_controls.npz",
+      "sha256": "87f284049bbd86a21145b5516d9d8f37d8350d10f6f6dbe8b4f6715318f08408",
+      "bytes": 41288
+    },
+    {
+      "root": "full_state",
+      "path": "fields/A_seed_150001.npz",
+      "sha256": "337a5da67673476f09d19ac6fcd4a2e6005b1b1fe1e659a9e18f3ff2a1f29ce7",
+      "bytes": 931127
+    },
+    {
+      "root": "original_archive",
+      "path": "archived-study/experiments/convergence_revision/results/A_original/seed_150001/evaluation_temperature.npz",
+      "sha256": "c82375627cca3dc012da0209394725a2a3922d0479654a6d5dddcea9b721d6ee",
+      "bytes": 150593
+    },
+    {
+      "root": "original_archive",
+      "path": "archived-study/experiments/convergence_revision/results/A_original/seed_151001/model.json",
+      "sha256": "919f1417fa53840c2ae964d0891f3ce7ece101bbeff594e808ba7949b5edad7e",
+      "bytes": 1905
+    },
+    {
+      "root": "original_archive",
+      "path": "archived-study/experiments/convergence_revision/results/A_original/seed_151001/weights.npz",
+      "sha256": "5b2194c844b73ddaf30e1fc12fc16db31b20ef563f25b9f54753150fef4bd7fa",
+      "bytes": 35174
+    },
+    {
+      "root": "original_archive",
+      "path": "archived-study/experiments/convergence_revision/results/A_original/seed_151001/fem_replay.npz",
+      "sha256": "00ea36b5ce6d8056e36fc7a8fda1130b34ae85c7320c432d85b91439b6f19ffd",
+      "bytes": 541820
+    },
+    {
+      "root": "original_archive",
+      "path": "archived-study/experiments/convergence_revision/results/A_original/seed_151001/fem_replay.json",
+      "sha256": "9e15886b761937f1e19566f2b1f5ae52e4aa4343541229724a6645d1d3c1f25d",
+      "bytes": 1247
+    },
+    {
+      "root": "original_archive",
+      "path": "archived-study/experiments/convergence_revision/results/A_original/seed_151001/result.json",
+      "sha256": "da15d5d0e44b2de7baef1bdc24e8ba07bc847ec273c9adb21a0ed7a209b0c9a4",
+      "bytes": 2129
+    },
+    {
+      "root": "original_archive",
+      "path": "archived-study/experiments/convergence_revision/results/A_original/seed_151001/frozen_controls.npz",
+      "sha256": "69b6f88ade78e7b4967f210eee9156c87c20679ef47c7a2b3df56f83ff59dd7d",
+      "bytes": 41253
+    },
+    {
+      "root": "full_state",
+      "path": "fields/A_seed_151001.npz",
+      "sha256": "3e3617f0d16a846f321e535b81f6907a803242ab7b4f4f21b5d91cdde4d0c513",
+      "bytes": 932950
+    },
+    {
+      "root": "original_archive",
+      "path": "archived-study/experiments/convergence_revision/results/A_original/seed_151001/evaluation_temperature.npz",
+      "sha256": "e10f8bda4983134c1a9cfb82e72753c124150acd39dfd15d1f223b40e17707e3",
+      "bytes": 150610
+    },
+    {
+      "root": "original_archive",
+      "path": "archived-study/experiments/convergence_revision/results/A_original/seed_152001/model.json",
+      "sha256": "9d71aa17c760800e96020df80d1a359046cff6adb26136c429899ee7626fd0f8",
+      "bytes": 1905
+    },
+    {
+      "root": "original_archive",
+      "path": "archived-study/experiments/convergence_revision/results/A_original/seed_152001/weights.npz",
+      "sha256": "2d449a8559937aae9ba0bf5691910490a50a9bdad1aec0c3b608f3f36afb0af0",
+      "bytes": 35185
+    },
+    {
+      "root": "original_archive",
+      "path": "archived-study/experiments/convergence_revision/results/A_original/seed_152001/fem_replay.npz",
+      "sha256": "2f1cc39e662611099639f1425d7aaa12a5dfe3918933c167ba6572343b626fb0",
+      "bytes": 541185
+    },
+    {
+      "root": "original_archive",
+      "path": "archived-study/experiments/convergence_revision/results/A_original/seed_152001/fem_replay.json",
+      "sha256": "a72637887754c5676f656590ddffca054c01e9450c4ab711a252e9af729ab47e",
+      "bytes": 1248
+    },
+    {
+      "root": "original_archive",
+      "path": "archived-study/experiments/convergence_revision/results/A_original/seed_152001/result.json",
+      "sha256": "5f50c8f3e3bba0b220ce60d64d3dda0edf0dd1403653af45df2a45c263989ce9",
+      "bytes": 2130
+    },
+    {
+      "root": "original_archive",
+      "path": "archived-study/experiments/convergence_revision/results/A_original/seed_152001/frozen_controls.npz",
+      "sha256": "0327a8afab986a47b6c22c9dff14d31e8b493458a7bbf8c4645164e979ae18cb",
+      "bytes": 41203
+    },
+    {
+      "root": "full_state",
+      "path": "fields/A_seed_152001.npz",
+      "sha256": "176f0f92f08e34877617328159921a3961bbd71d4e7f665db53dc3cf9ebc29cb",
+      "bytes": 932736
+    },
+    {
+      "root": "original_archive",
+      "path": "archived-study/experiments/convergence_revision/results/A_original/seed_152001/evaluation_temperature.npz",
+      "sha256": "6388a0bb8d1fd7832c45c7b5feff532c65de4cff0e83d05e2828e312b2337b29",
+      "bytes": 150661
+    },
+    {
+      "root": "original_archive",
+      "path": "archived-study/experiments/convergence_revision/results/A_original/seed_153001/model.json",
+      "sha256": "5048a5c3cf9a5f16b951f94ff1f03a96d6f62f6d2638ecce61038e66305cce0d",
+      "bytes": 1905
+    },
+    {
+      "root": "original_archive",
+      "path": "archived-study/experiments/convergence_revision/results/A_original/seed_153001/weights.npz",
+      "sha256": "e6702549635cb85c25752c73a5fe429d05f2aa5482c4247e498cfdb0d0508ee9",
+      "bytes": 35182
+    },
+    {
+      "root": "original_archive",
+      "path": "archived-study/experiments/convergence_revision/results/A_original/seed_153001/fem_replay.npz",
+      "sha256": "5221e87eff414924db9bf2178da9266e18ea70a1e6468cf61129721f5cee18dc",
+      "bytes": 541978
+    },
+    {
+      "root": "original_archive",
+      "path": "archived-study/experiments/convergence_revision/results/A_original/seed_153001/fem_replay.json",
+      "sha256": "253457ada7d0da61396993aca3c74afcf341e86c33d02f016efc01d162386d3c",
+      "bytes": 1249
+    },
+    {
+      "root": "original_archive",
+      "path": "archived-study/experiments/convergence_revision/results/A_original/seed_153001/result.json",
+      "sha256": "1eeb8ffa5b878b6318de9cc696f549ee9d006365ab4946e7951f2c2dc76fc76b",
+      "bytes": 2126
+    },
+    {
+      "root": "original_archive",
+      "path": "archived-study/experiments/convergence_revision/results/A_original/seed_153001/frozen_controls.npz",
+      "sha256": "a0e3f16756c140b24531d066e072d4124faabec922fc00b5ea5db14ef1cd1d0f",
+      "bytes": 41239
+    },
+    {
+      "root": "full_state",
+      "path": "fields/A_seed_153001.npz",
+      "sha256": "e5bca1d3fe8645ddc42c92574163fdeb540e488c16f3167d5213f2650d266ceb",
+      "bytes": 932803
+    },
+    {
+      "root": "original_archive",
+      "path": "archived-study/experiments/convergence_revision/results/A_original/seed_153001/evaluation_temperature.npz",
+      "sha256": "53bf2a5931a1ba38954b87b0b07f4cdb90bba75d17f96257327f979b32c6de81",
+      "bytes": 150673
+    },
+    {
+      "root": "original_archive",
+      "path": "archived-study/experiments/convergence_revision/results/A_original/seed_154001/model.json",
+      "sha256": "9680595e7b4282d5668b1c7158183e07b80c298d3c023ea40750a67913c5850c",
+      "bytes": 1905
+    },
+    {
+      "root": "original_archive",
+      "path": "archived-study/experiments/convergence_revision/results/A_original/seed_154001/weights.npz",
+      "sha256": "593e822a0096b6169d4eb4acb4a614f4f72b7e515e9ef07b1e8fa29c984bda56",
+      "bytes": 35180
+    },
+    {
+      "root": "original_archive",
+      "path": "archived-study/experiments/convergence_revision/results/A_original/seed_154001/fem_replay.npz",
+      "sha256": "aef8f4d7ce2416297e099b078a543660d50cd07ad81ca1198512e76d291c149d",
+      "bytes": 542249
+    },
+    {
+      "root": "original_archive",
+      "path": "archived-study/experiments/convergence_revision/results/A_original/seed_154001/fem_replay.json",
+      "sha256": "c1cd7ef83e7cb13c0cbd10da6382b8221460c7d5144bdc615407b6e6f9e85055",
+      "bytes": 1247
+    },
+    {
+      "root": "original_archive",
+      "path": "archived-study/experiments/convergence_revision/results/A_original/seed_154001/result.json",
+      "sha256": "bbda39f3a30ec17646c881b15399ce857beae566566c982271b4ad2fed894881",
+      "bytes": 2129
+    },
+    {
+      "root": "original_archive",
+      "path": "archived-study/experiments/convergence_revision/results/A_original/seed_154001/frozen_controls.npz",
+      "sha256": "cf5e78dc2dcf4fc86626f4f8429db92e64f81e94276a715a50937c08122d28c7",
+      "bytes": 41051
+    },
+    {
+      "root": "full_state",
+      "path": "fields/A_seed_154001.npz",
+      "sha256": "d86789477c34c54c85e8f442046e935950245113f13a729f645332204cb8b8e6",
+      "bytes": 933060
+    },
+    {
+      "root": "original_archive",
+      "path": "archived-study/experiments/convergence_revision/results/A_original/seed_154001/evaluation_temperature.npz",
+      "sha256": "49def3d2bbce644511b099a1771e87588677d78b478a56ce92ad73420618845e",
+      "bytes": 150529
+    },
+    {
+      "root": "original_archive",
+      "path": "archived-study/experiments/convergence_revision/results/A_original/seed_155001/model.json",
+      "sha256": "0e1e38e085924a5dd800bdc7fb7a88a08c03a67faab9b1ec2dfd7fca8dfa877f",
+      "bytes": 1905
+    },
+    {
+      "root": "original_archive",
+      "path": "archived-study/experiments/convergence_revision/results/A_original/seed_155001/weights.npz",
+      "sha256": "44b9e398eaec5f34a5dbd00e9b74142607d3b4c2467d82ea6f49069b39649864",
+      "bytes": 35175
+    },
+    {
+      "root": "original_archive",
+      "path": "archived-study/experiments/convergence_revision/results/A_original/seed_155001/fem_replay.npz",
+      "sha256": "b5296ca2631981ad6e065ec555072374c53e679c6a2a0cb3d7c4f8ea193f80f5",
+      "bytes": 542004
+    },
+    {
+      "root": "original_archive",
+      "path": "archived-study/experiments/convergence_revision/results/A_original/seed_155001/fem_replay.json",
+      "sha256": "dcf7f478b23c904ec61cd4f9cf85d38f6e71aedd6f57469bdf681473a0fde2d6",
+      "bytes": 1249
+    },
+    {
+      "root": "original_archive",
+      "path": "archived-study/experiments/convergence_revision/results/A_original/seed_155001/result.json",
+      "sha256": "59be8b84dc75770525e14835fcb594a1f47b5dfd46051be865745df0e674d20d",
+      "bytes": 2127
+    },
+    {
+      "root": "original_archive",
+      "path": "archived-study/experiments/convergence_revision/results/A_original/seed_155001/frozen_controls.npz",
+      "sha256": "253ac7c5e2f3ae5f05f59dcfce616ef7ff8f2432800e7a097908db97ddd681f5",
+      "bytes": 41373
+    },
+    {
+      "root": "full_state",
+      "path": "fields/A_seed_155001.npz",
+      "sha256": "6e036bc761c29a2af4cb79d946c9b270bf61e92479b7c80c1743e0ef3dc894d2",
+      "bytes": 934738
+    },
+    {
+      "root": "original_archive",
+      "path": "archived-study/experiments/convergence_revision/results/A_original/seed_155001/evaluation_temperature.npz",
+      "sha256": "61b6516b6fe584c45958ec28345ebb91f16a168d46ff324487c64cf41c13366f",
+      "bytes": 150850
+    },
+    {
+      "root": "original_archive",
+      "path": "archived-study/experiments/convergence_revision/results/A_original/seed_156001/model.json",
+      "sha256": "82215d6219823d010e920eeab218bda063a74d40e7bcd5ea706fcb458f173e58",
+      "bytes": 1905
+    },
+    {
+      "root": "original_archive",
+      "path": "archived-study/experiments/convergence_revision/results/A_original/seed_156001/weights.npz",
+      "sha256": "206dc28ff63ed478f0b2e98ca5ed3e3b72690c17b1657a27e0f5fee1cb55c191",
+      "bytes": 35186
+    },
+    {
+      "root": "original_archive",
+      "path": "archived-study/experiments/convergence_revision/results/A_original/seed_156001/fem_replay.npz",
+      "sha256": "9707c1d2d17dd9edca142443b775b47d2c5d6066913cf61c27839ff2db471caa",
+      "bytes": 541938
+    },
+    {
+      "root": "original_archive",
+      "path": "archived-study/experiments/convergence_revision/results/A_original/seed_156001/fem_replay.json",
+      "sha256": "25790f187bb9cc93f9777fb5a32a9e4a8d0e21d66720aa40a0f521592e7f635c",
+      "bytes": 1249
+    },
+    {
+      "root": "original_archive",
+      "path": "archived-study/experiments/convergence_revision/results/A_original/seed_156001/result.json",
+      "sha256": "ccce8cff09a14a8291178d7dd9e854bb30af09cb3a1bd728f9539b6abeaf1045",
+      "bytes": 2124
+    },
+    {
+      "root": "original_archive",
+      "path": "archived-study/experiments/convergence_revision/results/A_original/seed_156001/frozen_controls.npz",
+      "sha256": "4e8b1b2edadf05e169eeb9cdc6417e305969f7bb4f482eb5da391f4f803f94b7",
+      "bytes": 41386
+    },
+    {
+      "root": "full_state",
+      "path": "fields/A_seed_156001.npz",
+      "sha256": "a6a4fb0fa9579f837ee64e8667fe1d392a5c1088cd80ab9ea42f240892064184",
+      "bytes": 932562
+    },
+    {
+      "root": "original_archive",
+      "path": "archived-study/experiments/convergence_revision/results/A_original/seed_156001/evaluation_temperature.npz",
+      "sha256": "b0215d60c15c8fc4e07e92529000e2e7d61cf90e324047dc278fec9c5905e862",
+      "bytes": 150756
+    },
+    {
+      "root": "original_archive",
+      "path": "archived-study/experiments/convergence_revision/results/A_original/seed_157001/model.json",
+      "sha256": "66868a3a63e277787e6047c867bb0483b123c57ce5ac7356c80969b9b368800c",
+      "bytes": 1905
+    },
+    {
+      "root": "original_archive",
+      "path": "archived-study/experiments/convergence_revision/results/A_original/seed_157001/weights.npz",
+      "sha256": "099bb673b40e729e99a7d5e06ff55fb68727f1f8515fea4fee08783f9784e3a7",
+      "bytes": 35168
+    },
+    {
+      "root": "original_archive",
+      "path": "archived-study/experiments/convergence_revision/results/A_original/seed_157001/fem_replay.npz",
+      "sha256": "96cfc0e84c3463337a4b88af0025b9bf1158e4313233ddbfa4d6b4fdfe572dc1",
+      "bytes": 541732
+    },
+    {
+      "root": "original_archive",
+      "path": "archived-study/experiments/convergence_revision/results/A_original/seed_157001/fem_replay.json",
+      "sha256": "32cff53e2dae9541f313995c91a68fd9b455b0d6b33413269d07c7eb6ba731e1",
+      "bytes": 1249
+    },
+    {
+      "root": "original_archive",
+      "path": "archived-study/experiments/convergence_revision/results/A_original/seed_157001/result.json",
+      "sha256": "a3199ea29ec11aff6d0f7d910f50c8d4ad0f47b89b278505c67188f8062333c5",
+      "bytes": 2127
+    },
+    {
+      "root": "original_archive",
+      "path": "archived-study/experiments/convergence_revision/results/A_original/seed_157001/frozen_controls.npz",
+      "sha256": "ad577c65b2bb1b0feb0057641c68ca401b6df77f1748bcc0e1d54ce4aa069f7b",
+      "bytes": 41262
+    },
+    {
+      "root": "full_state",
+      "path": "fields/A_seed_157001.npz",
+      "sha256": "4cfce6580413ad57fc0ee83e04bccd0d4226f3ba247f0eb2aa9db2425ba35486",
+      "bytes": 932898
+    },
+    {
+      "root": "original_archive",
+      "path": "archived-study/experiments/convergence_revision/results/A_original/seed_157001/evaluation_temperature.npz",
+      "sha256": "a4dc8af2aabaae4351138e33afd5a11befe4b2319960d2a7ef915a654883b923",
+      "bytes": 150679
+    },
+    {
+      "root": "original_archive",
+      "path": "archived-study/experiments/convergence_revision/results/A_original/seed_158001/model.json",
+      "sha256": "be88fc7b78f0841a4a6bd08c00f5e5e8819c74856c267044683bb79f133a9f11",
+      "bytes": 1905
+    },
+    {
+      "root": "original_archive",
+      "path": "archived-study/experiments/convergence_revision/results/A_original/seed_158001/weights.npz",
+      "sha256": "8109ccaf785ba37a28a9869fd082ce8b2273115ec74b9037290f25788ea62c6c",
+      "bytes": 35163
+    },
+    {
+      "root": "original_archive",
+      "path": "archived-study/experiments/convergence_revision/results/A_original/seed_158001/fem_replay.npz",
+      "sha256": "dadd0ae3bc95869f4b3efda4a434528175af8fbcfda207b274c4ac19654d9f7d",
+      "bytes": 541914
+    },
+    {
+      "root": "original_archive",
+      "path": "archived-study/experiments/convergence_revision/results/A_original/seed_158001/fem_replay.json",
+      "sha256": "aad48374972b56575c90271bb6de1b4ec1d836bed43c70b728850608882ec79f",
+      "bytes": 1249
+    },
+    {
+      "root": "original_archive",
+      "path": "archived-study/experiments/convergence_revision/results/A_original/seed_158001/result.json",
+      "sha256": "383d92a1907cb634c70788ed76ed7ca836458fdef0f1cb6928e82ea052bab9ca",
+      "bytes": 2129
+    },
+    {
+      "root": "original_archive",
+      "path": "archived-study/experiments/convergence_revision/results/A_original/seed_158001/frozen_controls.npz",
+      "sha256": "a6019200e7d0a5f3af2f30826b08586a18d710762f3f4c8c066b607adba7b577",
+      "bytes": 41320
+    },
+    {
+      "root": "full_state",
+      "path": "fields/A_seed_158001.npz",
+      "sha256": "4473d5293279bf7572de9409923f4c13a5d39a58625df45f3525abc1728f0d8f",
+      "bytes": 934567
+    },
+    {
+      "root": "original_archive",
+      "path": "archived-study/experiments/convergence_revision/results/A_original/seed_158001/evaluation_temperature.npz",
+      "sha256": "78368455fdbfd6fcccef5770b366be67cda5f5665bc781cf665ac126a48bddcc",
+      "bytes": 150754
+    },
+    {
+      "root": "original_archive",
+      "path": "archived-study/experiments/convergence_revision/results/A_original/seed_159001/model.json",
+      "sha256": "851fa408b770344c3d665b301a4df9843d71ce078fdbd9ca1823548ae5d19bc9",
+      "bytes": 1905
+    },
+    {
+      "root": "original_archive",
+      "path": "archived-study/experiments/convergence_revision/results/A_original/seed_159001/weights.npz",
+      "sha256": "16ab7f431f53ad788522c3e4b084b5759949db6326712247f705c84f1766901b",
+      "bytes": 35161
+    },
+    {
+      "root": "original_archive",
+      "path": "archived-study/experiments/convergence_revision/results/A_original/seed_159001/fem_replay.npz",
+      "sha256": "bb7be932160f618299f5ef60201fa684bb405d888e283d32bc0cab6188b5d132",
+      "bytes": 542550
+    },
+    {
+      "root": "original_archive",
+      "path": "archived-study/experiments/convergence_revision/results/A_original/seed_159001/fem_replay.json",
+      "sha256": "17796e11efe812f87f9bfb62c6311505970ad23f22415d2bf7b7421b249ce6b8",
+      "bytes": 1249
+    },
+    {
+      "root": "original_archive",
+      "path": "archived-study/experiments/convergence_revision/results/A_original/seed_159001/result.json",
+      "sha256": "b1a8e2b06df1560416e4700fe9ef6a5ed9fa72070ff474d242652839001a510d",
+      "bytes": 2125
+    },
+    {
+      "root": "original_archive",
+      "path": "archived-study/experiments/convergence_revision/results/A_original/seed_159001/frozen_controls.npz",
+      "sha256": "c7eb832f4d6b8e03256034d654a6e5bedf5fce98fcff12256afaaadfbeba1f33",
+      "bytes": 41363
+    },
+    {
+      "root": "full_state",
+      "path": "fields/A_seed_159001.npz",
+      "sha256": "019d60ccdf7603a0a490c3f8fa514cef217f17bc11374dbd4773180bd157b60f",
+      "bytes": 933991
+    },
+    {
+      "root": "original_archive",
+      "path": "archived-study/experiments/convergence_revision/results/A_original/seed_159001/evaluation_temperature.npz",
+      "sha256": "6a9134ef69c48272eec62319d1b5297fe0a1a25bed2e42ad431971223a0a9c8b",
+      "bytes": 150561
+    },
+    {
+      "root": "original_archive",
+      "path": "analytic-B/results/configuration.json",
+      "sha256": "9e76db13685f53f166426de8b8a948ae5d96f8ef3cc66da4099de1e7784a604e",
+      "bytes": 3428
+    },
+    {
+      "root": "original_archive",
+      "path": "analytic-B/results/temperature_evaluation_quadrature.npz",
+      "sha256": "c24dce3afc8204117b1c1c7137534f4b0d99a9f653ac6dd43fc331b96eafee98",
+      "bytes": 174495
+    },
+    {
+      "root": "original_archive",
+      "path": "analytic-B/results/seed_150001/weights.npz",
+      "sha256": "88e7e300be5e67225bccdd88d59aa39ee29fc9410561ec740607321b3f019d86",
+      "bytes": 35191
+    },
+    {
+      "root": "original_archive",
+      "path": "analytic-B/results/seed_150001/fem_replay.npz",
+      "sha256": "81f6f44e62a23ffce9c4306aeae86d3324142cd3f59dd580a410f6927db4adec",
+      "bytes": 556145
+    },
+    {
+      "root": "original_archive",
+      "path": "analytic-B/results/seed_150001/fem_replay.json",
+      "sha256": "586bfce69c87884bc98436fe4b1350271e53ba795615bf4e45254a97e25e79b6",
+      "bytes": 1248
+    },
+    {
+      "root": "original_archive",
+      "path": "analytic-B/results/seed_150001/result.json",
+      "sha256": "a4d0def8e794f0aefd93c00f27a1b50795124fad3d738b54305b813a141dd7e1",
+      "bytes": 1730
+    },
+    {
+      "root": "original_archive",
+      "path": "analytic-B/results/seed_150001/frozen_controls.npz",
+      "sha256": "25143f4dfcda284f83b7dca0bbc9cd21fbdb87449a5f0981f452925c448eaeca",
+      "bytes": 42995
+    },
+    {
+      "root": "full_state",
+      "path": "fields/B_seed_150001.npz",
+      "sha256": "a8148b9029352662d8a661db45e38b485391f57660fd9930a7be6c84cafe08e3",
+      "bytes": 944625
+    },
+    {
+      "root": "original_archive",
+      "path": "analytic-B/results/seed_150001/evaluation_temperature.npz",
+      "sha256": "6fe9b92b133f5e58f6670222784867acbb576c38fd0b05db908190d42146f06f",
+      "bytes": 149752
+    },
+    {
+      "root": "original_archive",
+      "path": "analytic-B/results/seed_151001/weights.npz",
+      "sha256": "e21bbf5931e4f721a08e0af8c420597ed3f0f760becb3fb0111ba6f11f7657b4",
+      "bytes": 35167
+    },
+    {
+      "root": "original_archive",
+      "path": "analytic-B/results/seed_151001/fem_replay.npz",
+      "sha256": "5d49050c6e8b5beae86ac2080ce34fb12983e81bb447d172ac5c4272a8ad339a",
+      "bytes": 556628
+    },
+    {
+      "root": "original_archive",
+      "path": "analytic-B/results/seed_151001/fem_replay.json",
+      "sha256": "253e28daaaeb3c0c9de570789a2e0e350ca9284262c9af1b6ee1afc52da50fd6",
+      "bytes": 1250
+    },
+    {
+      "root": "original_archive",
+      "path": "analytic-B/results/seed_151001/result.json",
+      "sha256": "b49a124988aadc5d1be49f905eb55eedacf70f102c66cf5606105d28c55bac3d",
+      "bytes": 1729
+    },
+    {
+      "root": "original_archive",
+      "path": "analytic-B/results/seed_151001/frozen_controls.npz",
+      "sha256": "99ffceddf9a95a78f847135796910f3feac45d8b65776c4f950110f370140a1b",
+      "bytes": 42861
+    },
+    {
+      "root": "full_state",
+      "path": "fields/B_seed_151001.npz",
+      "sha256": "d77a518904090bd68ef66c93bb05f4a5c1fec4849ad3b75ec2f0447d120f7997",
+      "bytes": 945518
+    },
+    {
+      "root": "original_archive",
+      "path": "analytic-B/results/seed_151001/evaluation_temperature.npz",
+      "sha256": "3790ef3a54aef6ffd44e392fa390c8bf14762bb9685abdc3495c8c925fc13c1a",
+      "bytes": 150423
+    },
+    {
+      "root": "original_archive",
+      "path": "analytic-B/results/seed_152001/weights.npz",
+      "sha256": "d4c9ff1318658af212e676bcaca4382367a7e4b492a4f2b1bcae37d1390d4963",
+      "bytes": 35190
+    },
+    {
+      "root": "original_archive",
+      "path": "analytic-B/results/seed_152001/fem_replay.npz",
+      "sha256": "79e063826a67441fcf8201832da170b87b8505a757ac1061ab8a1ca8e28d2776",
+      "bytes": 556571
+    },
+    {
+      "root": "original_archive",
+      "path": "analytic-B/results/seed_152001/fem_replay.json",
+      "sha256": "50a279d79ed051c0f6345cf013b611dc2bb2a2cf3f6e450010ebd7006c41e45e",
+      "bytes": 1250
+    },
+    {
+      "root": "original_archive",
+      "path": "analytic-B/results/seed_152001/result.json",
+      "sha256": "6c8a1481a373b2638a0634a255c19b249b52716ae62d833693f721f986f85f16",
+      "bytes": 1728
+    },
+    {
+      "root": "original_archive",
+      "path": "analytic-B/results/seed_152001/frozen_controls.npz",
+      "sha256": "99f9ad43f56e79fc87a79970447aeea2e9cbcc3bef8c45001d8ff92c69315bb7",
+      "bytes": 42919
+    },
+    {
+      "root": "full_state",
+      "path": "fields/B_seed_152001.npz",
+      "sha256": "e111c5dd07f326b62631293e615c487dbe2eb2d24f93a74840bee0bd40f5ea33",
+      "bytes": 944899
+    },
+    {
+      "root": "original_archive",
+      "path": "analytic-B/results/seed_152001/evaluation_temperature.npz",
+      "sha256": "d4d69c8e6fb88d55cbc7071d1c8179abf3571b14cbebc3bf1f6dfe5af8f82b36",
+      "bytes": 150176
+    },
+    {
+      "root": "original_archive",
+      "path": "analytic-B/results/seed_153001/weights.npz",
+      "sha256": "7299d07f3d45dd704cf0098c6335b07482c4f55af1227de7d84cd33ba2719677",
+      "bytes": 35182
+    },
+    {
+      "root": "original_archive",
+      "path": "analytic-B/results/seed_153001/fem_replay.npz",
+      "sha256": "fef8d0a68897883c8f5b66539f92c6a12ba919baeba78b9f7f19bfdee5a572e7",
+      "bytes": 556627
+    },
+    {
+      "root": "original_archive",
+      "path": "analytic-B/results/seed_153001/fem_replay.json",
+      "sha256": "685bced550f07d00caf619e81ce306a96e0eaa48a7a3b7eebadeedb8b283df6c",
+      "bytes": 1248
+    },
+    {
+      "root": "original_archive",
+      "path": "analytic-B/results/seed_153001/result.json",
+      "sha256": "4666d5d22d28405b44e5490e7c1a478fe4ee41e69a87fbe1fb07e7d86273aaa3",
+      "bytes": 1727
+    },
+    {
+      "root": "original_archive",
+      "path": "analytic-B/results/seed_153001/frozen_controls.npz",
+      "sha256": "b3e4bdc2271b70f5d54d959a7f0db6ca0358cd7abb757c2731605a47cdd3d14c",
+      "bytes": 42887
+    },
+    {
+      "root": "full_state",
+      "path": "fields/B_seed_153001.npz",
+      "sha256": "6beefbd96838b7dac58610a3d07a614e2a0292931c455bd8317029671f947b7c",
+      "bytes": 945287
+    },
+    {
+      "root": "original_archive",
+      "path": "analytic-B/results/seed_153001/evaluation_temperature.npz",
+      "sha256": "c78b702034d872b85b48d90afa551554d5ef7e742f3d810b9d31e165d8431622",
+      "bytes": 150475
+    },
+    {
+      "root": "original_archive",
+      "path": "analytic-B/results/seed_154001/weights.npz",
+      "sha256": "39c9b5926172177503fd2952a722479f1d7cc7f5d46b87b08860334fe35a8ddf",
+      "bytes": 35167
+    },
+    {
+      "root": "original_archive",
+      "path": "analytic-B/results/seed_154001/fem_replay.npz",
+      "sha256": "02a8988f7901de9792f41df70bc8fc92bffe7cb65389f72f5736a0f4befbdfbb",
+      "bytes": 556367
+    },
+    {
+      "root": "original_archive",
+      "path": "analytic-B/results/seed_154001/fem_replay.json",
+      "sha256": "4ff198dd6895ec5004c4704d93f60d047ff8cd82bd06ca148681764ce99ac7f4",
+      "bytes": 1250
+    },
+    {
+      "root": "original_archive",
+      "path": "analytic-B/results/seed_154001/result.json",
+      "sha256": "15b57562a1338fb34cebf0cb7a75fb8ba784be09f8aabe55aad80c375e292953",
+      "bytes": 1724
+    },
+    {
+      "root": "original_archive",
+      "path": "analytic-B/results/seed_154001/frozen_controls.npz",
+      "sha256": "c54d014c969baf9b3f8309c87af011dd34b10a89e60bc5b2ed9ec775c88b808d",
+      "bytes": 42976
+    },
+    {
+      "root": "full_state",
+      "path": "fields/B_seed_154001.npz",
+      "sha256": "8f5e4e09bf09a2c486bce2f206119fb77c040e59eaccf5f3e8f35b543b2bee0d",
+      "bytes": 944980
+    },
+    {
+      "root": "original_archive",
+      "path": "analytic-B/results/seed_154001/evaluation_temperature.npz",
+      "sha256": "b62bb9b037707a303b9b6e189abac142e64756964ebb8156665911ef1ff47048",
+      "bytes": 150058
+    },
+    {
+      "root": "original_archive",
+      "path": "analytic-B/results/seed_155001/weights.npz",
+      "sha256": "9e6380368404dd13734ba4dd2888a2f180ce347caf14effbd9448979c8c85886",
+      "bytes": 35194
+    },
+    {
+      "root": "original_archive",
+      "path": "analytic-B/results/seed_155001/fem_replay.npz",
+      "sha256": "b5ff3e87e3233af9d3f7e23a3c15a5ac239deaf3bb595d9bfa71b9aca1df2744",
+      "bytes": 555955
+    },
+    {
+      "root": "original_archive",
+      "path": "analytic-B/results/seed_155001/fem_replay.json",
+      "sha256": "c59787cc4b9bd8c881f33ee93ea09ca2e5faa3b88d0f96c2ef47bbe97eb82740",
+      "bytes": 1248
+    },
+    {
+      "root": "original_archive",
+      "path": "analytic-B/results/seed_155001/result.json",
+      "sha256": "cabf00e40bba8be23373823291e18c0a5d434edbb8c350f6f77791e9d54845bc",
+      "bytes": 1727
+    },
+    {
+      "root": "original_archive",
+      "path": "analytic-B/results/seed_155001/frozen_controls.npz",
+      "sha256": "d5a4d80b40c3f8a29665196366a253437d76a83ebd14660394d719d22017e6a3",
+      "bytes": 42969
+    },
+    {
+      "root": "full_state",
+      "path": "fields/B_seed_155001.npz",
+      "sha256": "f27ebce6c6b09289ec0ce8b1eff3d64571122d0c156b19515400c7f7b9cdc646",
+      "bytes": 945048
+    },
+    {
+      "root": "original_archive",
+      "path": "analytic-B/results/seed_155001/evaluation_temperature.npz",
+      "sha256": "0c2c78574d17ec619a63f29c2431396c256b096b1001f7c109fb13e7c6802858",
+      "bytes": 150651
+    },
+    {
+      "root": "original_archive",
+      "path": "analytic-B/results/seed_156001/weights.npz",
+      "sha256": "5b347e2744df908a893baa766d617eaa46c99da561d299312676229422b394fd",
+      "bytes": 35170
+    },
+    {
+      "root": "original_archive",
+      "path": "analytic-B/results/seed_156001/fem_replay.npz",
+      "sha256": "f63e3032594be7456c536071a00a957767e1d75ef5a4a1b343a50877f56b40b1",
+      "bytes": 556483
+    },
+    {
+      "root": "original_archive",
+      "path": "analytic-B/results/seed_156001/fem_replay.json",
+      "sha256": "f6a71fcb585b4e05bd455cc87288c7f3a3f80dc220a6d2aebc893cdfc0bdcc88",
+      "bytes": 1249
+    },
+    {
+      "root": "original_archive",
+      "path": "analytic-B/results/seed_156001/result.json",
+      "sha256": "1c8904f268266b1f56f0e85a41776496d50bfb51aee4c3b42248f0c4581509d6",
+      "bytes": 1728
+    },
+    {
+      "root": "original_archive",
+      "path": "analytic-B/results/seed_156001/frozen_controls.npz",
+      "sha256": "d4810dabfe98572213b6789a551b73c0be236202fc760fde23032623f9a93aef",
+      "bytes": 42887
+    },
+    {
+      "root": "full_state",
+      "path": "fields/B_seed_156001.npz",
+      "sha256": "1915397f7ea2a71353058d0f1dad2dc41f6f82725864b8a973f0c3e0517e3eb9",
+      "bytes": 945013
+    },
+    {
+      "root": "original_archive",
+      "path": "analytic-B/results/seed_156001/evaluation_temperature.npz",
+      "sha256": "8f86b4c48f7179d64b9ba799bf21d7d1586eb5d56bee29edc2374e850772c17c",
+      "bytes": 149915
+    },
+    {
+      "root": "original_archive",
+      "path": "analytic-B/results/seed_157001/weights.npz",
+      "sha256": "376207c81f7887b181f5e6e37dd800159ae9225a793d174107a98144eee156f7",
+      "bytes": 35178
+    },
+    {
+      "root": "original_archive",
+      "path": "analytic-B/results/seed_157001/fem_replay.npz",
+      "sha256": "5661e58a3965561d305fb605b2a0953bd9395a457a4a98071f70d87b264c6fc1",
+      "bytes": 556600
+    },
+    {
+      "root": "original_archive",
+      "path": "analytic-B/results/seed_157001/fem_replay.json",
+      "sha256": "073db405a5c199732bdae2636e29bb4956edcd5eaf3f2602472c7e3516c0d0d6",
+      "bytes": 1250
+    },
+    {
+      "root": "original_archive",
+      "path": "analytic-B/results/seed_157001/result.json",
+      "sha256": "dcef628e86eff7a1704f3828c678ff49fecc7c343e6349dd661cc8391dc76855",
+      "bytes": 1731
+    },
+    {
+      "root": "original_archive",
+      "path": "analytic-B/results/seed_157001/frozen_controls.npz",
+      "sha256": "345ddfa970d8f6dde6125c69794b31cf41e031defc36ed06927b68d027e38dae",
+      "bytes": 42787
+    },
+    {
+      "root": "full_state",
+      "path": "fields/B_seed_157001.npz",
+      "sha256": "fda967a006e3e96dc90942c027a0b6b1d2be9bf1ca09dbb45eac2772e7f804a3",
+      "bytes": 944830
+    },
+    {
+      "root": "original_archive",
+      "path": "analytic-B/results/seed_157001/evaluation_temperature.npz",
+      "sha256": "153d00d90f72ef0881d6204c2b73f9babaffe659f566357fe14e457de57baf02",
+      "bytes": 150320
+    },
+    {
+      "root": "original_archive",
+      "path": "analytic-B/results/seed_158001/weights.npz",
+      "sha256": "cdd66be19985e66b3f611740f325e482803401a8cd9f524fb4256c12d5fa267b",
+      "bytes": 35170
+    },
+    {
+      "root": "original_archive",
+      "path": "analytic-B/results/seed_158001/fem_replay.npz",
+      "sha256": "ae935f6b80ece2c72e017b6c68bdc7aa9524080d0951df7ffacd3e48726819c1",
+      "bytes": 556174
+    },
+    {
+      "root": "original_archive",
+      "path": "analytic-B/results/seed_158001/fem_replay.json",
+      "sha256": "fce10b31b8007ac15bdf68c78ae067abdc9fbfee2360df80d7001bcd6c8954bf",
+      "bytes": 1248
+    },
+    {
+      "root": "original_archive",
+      "path": "analytic-B/results/seed_158001/result.json",
+      "sha256": "16cf5cccf9fd84e3c98ecd83028054a9505b4d13258563158755295d8ba9287b",
+      "bytes": 1729
+    },
+    {
+      "root": "original_archive",
+      "path": "analytic-B/results/seed_158001/frozen_controls.npz",
+      "sha256": "89035f00ec4c5eaf5c3d97d1e8f4fcaf2426bf82d8fb2caac5a220641414749d",
+      "bytes": 42985
+    },
+    {
+      "root": "full_state",
+      "path": "fields/B_seed_158001.npz",
+      "sha256": "b5b99101faa5cfb663ece052c180f84bf58b6eb0a5c79ec193d8a8b84601dac6",
+      "bytes": 945366
+    },
+    {
+      "root": "original_archive",
+      "path": "analytic-B/results/seed_158001/evaluation_temperature.npz",
+      "sha256": "7bc72656e58cd2754cbdea4a191cf5874493a8abe3f192785e3610bc63ef95bf",
+      "bytes": 149708
+    },
+    {
+      "root": "original_archive",
+      "path": "analytic-B/results/seed_159001/weights.npz",
+      "sha256": "c491885a41bd67d20843cd2436c359c6c61941af1514f6f111106be799ad17ea",
+      "bytes": 35154
+    },
+    {
+      "root": "original_archive",
+      "path": "analytic-B/results/seed_159001/fem_replay.npz",
+      "sha256": "e23a7f7dd34c2411b513d9f3426b6b168099d1f345a0d3f4fc1e09914f6cae70",
+      "bytes": 555662
+    },
+    {
+      "root": "original_archive",
+      "path": "analytic-B/results/seed_159001/fem_replay.json",
+      "sha256": "72c7a596568cccb0d05eec9259009f801e4b32118cfaf9301d87b525607c29d0",
+      "bytes": 1247
+    },
+    {
+      "root": "original_archive",
+      "path": "analytic-B/results/seed_159001/result.json",
+      "sha256": "da2c537884a61f36490f0b3019811985f62098d0614508d5ba4a27eef6177467",
+      "bytes": 1727
+    },
+    {
+      "root": "original_archive",
+      "path": "analytic-B/results/seed_159001/frozen_controls.npz",
+      "sha256": "ff7fc2a6725a36c2332eae1d00c96503146cdde9082f1a56d98ded6dab1de8f8",
+      "bytes": 43020
+    },
+    {
+      "root": "full_state",
+      "path": "fields/B_seed_159001.npz",
+      "sha256": "728773d8d48ebd1b09570e90a4e9e1f91a20fd4332ad44862f3ce006dc2cfeee",
+      "bytes": 945654
+    },
+    {
+      "root": "original_archive",
+      "path": "analytic-B/results/seed_159001/evaluation_temperature.npz",
+      "sha256": "ac8d6c34ec47973d733e5fce1f38fe5583f6acecd1d194f22c8b71a7daa98205",
+      "bytes": 149775
+    },
+    {
+      "root": "original_archive",
+      "path": "analytic-B/sensitivity/results/temperature_evaluation_quadrature.npz",
+      "sha256": "4b208cbb66acf9ecefca61bc342e8df6f4ad114a108c060631914d0a644f6f0c",
+      "bytes": 175097
+    },
+    {
+      "root": "original_archive",
+      "path": "analytic-B/sensitivity/results/seed_150001/evaluation_temperature.npz",
+      "sha256": "c8d464cb90b805d2240989eda99e3131aaf8e2117be11aa6d19db23330d7e65d",
+      "bytes": 149803
+    },
+    {
+      "root": "original_archive",
+      "path": "analytic-B/sensitivity/results/seed_150001/fem_replay.npz",
+      "sha256": "695a57bf7f053c9fbe90d2f37bf4b76381619de64d0cd6ce3a08e9948912db1c",
+      "bytes": 555989
+    },
+    {
+      "root": "original_archive",
+      "path": "analytic-B/sensitivity/results/seed_151001/evaluation_temperature.npz",
+      "sha256": "3d07879feb7e55b6ce39273c7dbc4aca8a84e52a622f99d1ecbcfa492e05b995",
+      "bytes": 150484
+    },
+    {
+      "root": "original_archive",
+      "path": "analytic-B/sensitivity/results/seed_151001/fem_replay.npz",
+      "sha256": "ef5fa0ec180d0ab5e8c97ddc79e84673d4925a19253f73006a94ee29e2bbd2cf",
+      "bytes": 556683
+    },
+    {
+      "root": "original_archive",
+      "path": "analytic-B/sensitivity/results/seed_152001/evaluation_temperature.npz",
+      "sha256": "0cb9ab008bfd92e7e9cffc17208a015e60fb47bbf466484bb6d6efb757be3d14",
+      "bytes": 150192
+    },
+    {
+      "root": "original_archive",
+      "path": "analytic-B/sensitivity/results/seed_152001/fem_replay.npz",
+      "sha256": "91a58666780e96532cd640ad3b5cf0d69dd3afd1ccad1da2d3bd116ef114f277",
+      "bytes": 556394
+    },
+    {
+      "root": "original_archive",
+      "path": "analytic-B/sensitivity/results/seed_153001/evaluation_temperature.npz",
+      "sha256": "e6c5fc633f2e30fee5295a8b81106aa6c9cca50b235f28066d928992b0c62127",
+      "bytes": 150624
+    },
+    {
+      "root": "original_archive",
+      "path": "analytic-B/sensitivity/results/seed_153001/fem_replay.npz",
+      "sha256": "06f12234c6c2fb781b49006fd44ad1df0dd2f3e1e3a80b02bf870974d2a79297",
+      "bytes": 556591
+    },
+    {
+      "root": "original_archive",
+      "path": "analytic-B/sensitivity/results/seed_154001/evaluation_temperature.npz",
+      "sha256": "5ff62bc5a335473426bf9c8a1565220e77df6c6e3c4f296a3e24bce02740108a",
+      "bytes": 149764
+    },
+    {
+      "root": "original_archive",
+      "path": "analytic-B/sensitivity/results/seed_154001/fem_replay.npz",
+      "sha256": "2d6092501522735de1e8c30f86f3ab592634a61600e0e6d6bdcb0876b4b43afb",
+      "bytes": 556002
+    },
+    {
+      "root": "original_archive",
+      "path": "analytic-B/sensitivity/results/seed_155001/evaluation_temperature.npz",
+      "sha256": "56a1896d0c9af796938e88c9e65a33b5073bbbaa0162bd758a66313d95d0b27c",
+      "bytes": 150421
+    },
+    {
+      "root": "original_archive",
+      "path": "analytic-B/sensitivity/results/seed_155001/fem_replay.npz",
+      "sha256": "8667a4fc3a5ecc64f79734902bf8c7124399a63bf9f3a1c886442d42a236dfd0",
+      "bytes": 555911
+    },
+    {
+      "root": "original_archive",
+      "path": "analytic-B/sensitivity/results/seed_156001/evaluation_temperature.npz",
+      "sha256": "2774b960c35d3ff07da4f9ba4c08f28ebcf906339f1a7bc62e96e29ce93f4f74",
+      "bytes": 150156
+    },
+    {
+      "root": "original_archive",
+      "path": "analytic-B/sensitivity/results/seed_156001/fem_replay.npz",
+      "sha256": "191a4da6c72277d467a37993348cc382d77040c47e41fa762e30629dfdddb5a9",
+      "bytes": 556162
+    },
+    {
+      "root": "original_archive",
+      "path": "analytic-B/sensitivity/results/seed_157001/evaluation_temperature.npz",
+      "sha256": "e449982cfabc805ebc874e540a15cf3e5871b81066733e557a150c199b7b1fd4",
+      "bytes": 150735
+    },
+    {
+      "root": "original_archive",
+      "path": "analytic-B/sensitivity/results/seed_157001/fem_replay.npz",
+      "sha256": "a2a11f9ede45c3e5448f07774667c78b7ca0633eef17c11fbc1fd80c8ccb34e8",
+      "bytes": 556558
+    },
+    {
+      "root": "original_archive",
+      "path": "analytic-B/sensitivity/results/seed_158001/evaluation_temperature.npz",
+      "sha256": "c5b5c291b295b5edfb7d2c0f1d38abdd9d16168f7acfc74187859355fdf82837",
+      "bytes": 150109
+    },
+    {
+      "root": "original_archive",
+      "path": "analytic-B/sensitivity/results/seed_158001/fem_replay.npz",
+      "sha256": "5694712c7b1ede70cf1817a243d3ce40e8acc97e5b210c3e99fb6853d1127243",
+      "bytes": 556287
+    },
+    {
+      "root": "original_archive",
+      "path": "analytic-B/sensitivity/results/seed_159001/evaluation_temperature.npz",
+      "sha256": "1b86999a3fe64407376507ea9fb362b77c2be167e45177edefa9a066bd293134",
+      "bytes": 149458
+    },
+    {
+      "root": "original_archive",
+      "path": "analytic-B/sensitivity/results/seed_159001/fem_replay.npz",
+      "sha256": "56b2b6d1db7da4f4cf9e939b764a08229207eb54daf1092034e2cf7ba8050b8a",
+      "bytes": 556171
+    },
+    {
+      "root": "original_archive",
+      "path": "archived-study/experiments/case_a/a_reference_1344_800.npz",
+      "sha256": "fb51f65677eaf7af71fd52b4cd29ab104bc5ab16b2c239fb8e0934bd0ad4601a",
+      "bytes": 1082940
+    },
+    {
+      "root": "original_archive",
+      "path": "archived-study/experiments/case_a/a_reference_1344_800.json",
+      "sha256": "b4e2692e7ad321c97abf1ae619b23790087af8b3b2cd60281db55fd343606cf7",
+      "bytes": 1948
+    }
+  ],
+  "source_files_unchanged": true,
+  "extraction_script_sha256": "f7b9dfbcd319139075e069d5db95b37205b3bdb6570bbbd8169337d04832f22b",
+  "new_training": 0,
+  "new_PDE_solves": 0,
+  "input_files": {
+    "control_A_arrays.npz": {
+      "sha256": "378de08c0e9d693a47a38f69f3e368f7c760ddd1555a31bb241ec3631f0f2e33",
+      "bytes": 298724
+    },
+    "core_velocity_samples.npz": {
+      "sha256": "2a23f21f71fc9591c78d40365d736eb5d76325843c8b33533cd861c61b757473",
+      "bytes": 483704
+    },
+    "metadata.json": {
+      "sha256": "72274b31e7d3d579b8526a08a58aa3a50b6b930ef225f0ec1d81a7da7e4dea9e",
+      "bytes": 19300
+    },
+    "temperature_samples.npz": {
+      "sha256": "26c008089cbec83d94a7eb68f1303426a90af72e67219147826b307d554c9950",
+      "bytes": 9664770
+    }
+  }
+}

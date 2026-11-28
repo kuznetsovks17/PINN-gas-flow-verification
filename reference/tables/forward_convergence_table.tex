@@ -1,0 +1,24 @@
+% Generated from full-precision, hash-checked source CSV files.
+\begin{table}[!htbp]
+\centering
+\caption{Observed FEM self-convergence orders at the prescribed case-A generating controls, computed by \eqref{eq:fem-observed-order}. Spatial triplets are $(336,672,1344)$ and $(672,1344,2688)$ elements, respectively, at 800 time steps. Temporal triplets are $(200,400,800)$ and $(400,800,1600)$ steps, respectively, on the 1,344-element mesh. The inlet and outlet cores are defined in \eqref{eq:cores}. Differences between the saved 41-time bilinear reconstructions are integrated exactly, using each region\textquotesingle s own measure.}
+\label{tab:forward-convergence}
+\begin{tabular*}{\linewidth}{l!{\extracolsep{\fill}}lD{.}{.}{1.2}D{.}{.}{1.2}D{.}{.}{1.2}D{.}{.}{1.2}}
+Region & Field & \multicolumn{2}{c}{Spatial refinement} & \multicolumn{2}{c}{Temporal refinement} \\
+\cmidrule(lr){3-4}\cmidrule(lr){5-6}
+ & & \multicolumn{1}{c}{Coarser triplet} & \multicolumn{1}{c}{Finer triplet} & \multicolumn{1}{c}{Coarser triplet} & \multicolumn{1}{c}{Finer triplet} \\
+\midrule
+\starttabularbody
+Global & $\rho$ & 2.00 & 2.01 & 1.90 & 1.98 \\
+ & $u$ & 1.99 & 2.01 & 1.90 & 1.97 \\
+ & $T$ & 2.01 & 2.02 & 1.90 & 1.97 \\
+\addlinespace
+Left core & $\rho$ & 1.96 & 1.99 & 1.94 & 1.98 \\
+ & $u$ & 1.94 & 1.98 & 1.95 & 1.98 \\
+ & $T$ & 1.98 & 2.00 & 1.95 & 1.98 \\
+\addlinespace
+Right core & $\rho$ & 1.99 & 2.00 & 1.97 & 1.99 \\
+ & $u$ & 2.04 & 2.02 & 1.97 & 1.99 \\
+ & $T$ & 1.91 & 1.97 & 1.97 & 1.99 \\
+\end{tabular*}
+\end{table}

@@ -1,0 +1,125 @@
+{
+  "figure": "verification_points",
+  "caption": "Actual spatial point sets for the principal A/B verification study. The four rows show the baseline finite-element mesh, the PDE/moment training locations, the temperature-loss quadrature, and the common verification quadrature. Every distinct spatial coordinate is plotted; no points are subsampled. The left panel spans the normalized domain. The other panels resolve the intervals from each boundary to eight stationary reference decay lengths, using dimensional wall distance in micrometres. The PDE/moment row contains 144 interior locations and two boundary locations used to evaluate fluxes. Its interior spatial coordinates coincide with those of the temperature loss, but the two space\u2013time point sets use different temporal rules (14 and 80 nodes, respectively). The verification rule has 192 spatial and 120 temporal nodes, including 20 spatial nodes in each wall core. These are spatial projections of the computational point sets. Integral comparisons use positive physical quadrature weights, so dense sampling near a boundary does not enlarge its physical measure.",
+  "source_files": {
+    "fem_mesh": {
+      "path": "original_workspace/review_inputs/JIIP_reproducibility/archived-study/experiments/convergence_revision/results/A_original/seed_150001/fem_replay.npz",
+      "sha256": "247a4372263618ab255172913d72b865f4f392e50283953605c921ce22a20409"
+    },
+    "model_config": {
+      "path": "original_workspace/review_inputs/JIIP_reproducibility/archived-study/experiments/convergence_revision/results/A_original/seed_150001/model.json",
+      "sha256": "0958b6edfbdc0b68b8b4375d93af05726cfd344cd507eb391ec03a2a0e94fda4"
+    },
+    "study_config": {
+      "path": "original_workspace/review_inputs/JIIP_reproducibility/archived-study/experiments/convergence_revision/results/A_original/configuration.json",
+      "sha256": "4e8e8c496625cfe7a8593eeeade48ad8b8a2eb70cfea8dfb582720c23b9bd3bf"
+    },
+    "saved_physics_grid": {
+      "path": "original_workspace/review_inputs/JIIP_reproducibility/archived-study/solver/runs/pressure_fresh/training_grid.npz",
+      "sha256": "a74246567ebf265d08c92a122be3b5036d49d74de78e3f2c0298ea32cd78ec61"
+    },
+    "physics_grid_generator": {
+      "path": "original_workspace/review_inputs/JIIP_reproducibility/archived-study/solver/fast_training.py",
+      "sha256": "83d6a4f2df97c7db76b3fcd826a67a1f32a2badd44137de66dbb2b911b84b722"
+    },
+    "temperature_training_grid": {
+      "path": "original_workspace/review_inputs/JIIP_reproducibility/analytic-B/results/temperature_training_quadrature.npz",
+      "sha256": "2ab69c311b6b42acb2dec6c7c6925383df20abc436dfc140fb55dca44fbfaf05"
+    },
+    "temperature_verification_grid": {
+      "path": "original_workspace/review_inputs/JIIP_reproducibility/analytic-B/results/temperature_evaluation_quadrature.npz",
+      "sha256": "c24dce3afc8204117b1c1c7137534f4b0d99a9f653ac6dd43fc331b96eafee98"
+    }
+  },
+  "spatial_node_counts": {
+    "fem": {
+      "whole": 673,
+      "left_core": 49,
+      "right_core": 49
+    },
+    "physics": {
+      "whole": 146,
+      "left_core": 16,
+      "right_core": 16
+    },
+    "thermal": {
+      "whole": 144,
+      "left_core": 15,
+      "right_core": 15
+    },
+    "verification": {
+      "whole": 192,
+      "left_core": 20,
+      "right_core": 20
+    }
+  },
+  "temporal_node_counts": {
+    "physics": 14,
+    "thermal": 80,
+    "verification": 120
+  },
+  "total_point_counts": {
+    "physics": 2044,
+    "thermal": 11520,
+    "verification": 23040
+  },
+  "length_scales": {
+    "ell_left": 2.402943130437406e-08,
+    "ell_right": 6.770713038532898e-08,
+    "length_scale_m": 1.3765753615509804
+  },
+  "core_extents_um": {
+    "left": 0.26462658468546535,
+    "right": 0.7456317399181089
+  },
+  "physics_boundary_point_meaning": "The row includes x=0 and x=1 boundary jets used for conservative flux/moment calculations.",
+  "comparison_domains": "Full spatial domain and inclusive wall-coordinate display windows 0<=d<=8*ell. Evaluation nodes are all interior, so strict/inclusive definitions select the same 20 nodes per core.",
+  "selection": "All unique spatial nodes are shown in each displayed region; no subsampling or invented coordinates.",
+  "checks": {
+    "saved_physics_grid_equals_original_generator": true,
+    "generator_file_sha_matches_A_study_configuration": true,
+    "thermal_quadrature_array_hash_matches_A_study_configuration": true,
+    "verification_quadrature_array_hash_matches_A_study_configuration": true,
+    "thermal_spatial_nodes_equal_physics_interior_nodes": true,
+    "temperature_training_quadrature_sha256": "d45b1f8da5bad2184014e4b42ca7f25fc61320211d19f66be53d4cf18ec93e8f",
+    "temperature_evaluation_quadrature_sha256": "3e330efa730a892acdabed5122b19e01bf526920551e073a6c9f7d67a276bde2"
+  },
+  "csv_sha256": "d66d8c5e86595a7bbcc95c7b4bf94b80e65dfedf4e16528bbb2d9c6c0f48493b",
+  "standalone_plot": {
+    "input_csv": "original_workspace/revision_work/editorial_revision/data/verification_points.csv",
+    "csv_sha256": "d66d8c5e86595a7bbcc95c7b4bf94b80e65dfedf4e16528bbb2d9c6c0f48493b",
+    "rows": 1155,
+    "display_counts": {
+      "whole": {
+        "fem": 673,
+        "physics": 146,
+        "thermal": 144,
+        "verification": 192
+      },
+      "left_core": {
+        "fem": 49,
+        "physics": 16,
+        "thermal": 15,
+        "verification": 20
+      },
+      "right_core": {
+        "fem": 49,
+        "physics": 16,
+        "thermal": 15,
+        "verification": 20
+      }
+    },
+    "external_data_needed_to_plot": false,
+    "width_inches": 7.1,
+    "height_inches": 3.05,
+    "font_sizes_pt": {
+      "body": 9.5,
+      "ticks": 9.5,
+      "titles": 10.0
+    }
+  },
+  "artifacts": {
+    "pdf_sha256": "2f9f0f9138b4f7aa0f209f45e248c10f00daac1a2aa53b02d0ac4fcc6b26b8af",
+    "png_sha256": "39ef0f9c2b4cfe44e2702e6e271dbc3589807aae3a40653181030a285dad1e8a"
+  }
+}

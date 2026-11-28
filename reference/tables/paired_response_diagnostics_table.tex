@@ -1,0 +1,13 @@
+% Generated from full-precision, hash-checked source JSON data.
+\begin{table}[!htbp]
+\centering
+\caption{Response to the paired change in target B. Entries are mean $\pm$ sample standard deviation over ten matched initialization pairs, with each metric computed before aggregation. The projection $\alpha$ and relative pattern discrepancy $\eta$ are dimensionless; $D_T^{\mathrm{resp}}$ is in kelvin. The requested increment has RMS approximately $0.129\ \mathrm K$. Definitions are given in \eqref{eq:paired-response-metrics}.}
+\label{tab:paired-response}
+\begin{tabular*}{\linewidth}{l!{\extracolsep{\fill}}D{.}{.}{1.2}@{\extracolsep{0pt}\,${}\pm{}$\,}D{.}{.}{1.2}!{\extracolsep{\fill}}D{.}{.}{1.3}@{\extracolsep{0pt}\,${}\pm{}$\,}D{.}{.}{1.3}!{\extracolsep{\fill}}D{.}{.}{1.2}@{\extracolsep{0pt}\,${}\pm{}$\,}D{.}{.}{1.2}}
+Solver & \multicolumn{2}{c}{Projection $\alpha$} & \multicolumn{2}{c}{$D_T^{\mathrm{resp}}$ (K)} & \multicolumn{2}{c}{Relative error $\eta$} \\
+\midrule
+\starttabularbody
+PINN & 0.71 & 0.25 & 0.093 & 0.040 & 0.72 & 0.31 \\
+FEM & 0.63 & 0.35 & 0.112 & 0.053 & 0.87 & 0.41 \\
+\end{tabular*}
+\end{table}

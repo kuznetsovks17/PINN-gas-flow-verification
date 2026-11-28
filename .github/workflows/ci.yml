@@ -1,0 +1,25 @@
+name: Reproducibility checks
+
+on:
+  push:
+  pull_request:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  compact-reproduction:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/setup-python@v7
+        with:
+          python-version: "3.12"
+          cache: pip
+          cache-dependency-path: requirements-core.txt
+      - name: Install numerical dependencies
+        run: python -m pip install -r requirements-core.txt
+      - name: Check inputs, CLIs, diagnostics, and seven tables
+        run: python scripts/smoke_check.py

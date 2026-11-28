@@ -1,0 +1,243 @@
+{
+  "figure": "state_ensemble",
+  "caption": "Complete-state PINN\u2013FEM agreement for the two principal targets. Rows show density, velocity, and temperature; columns show the full space\u2013time domain, the left core x < 8 ell_L, and the right core 1 \u2212 x < 8 ell_R, where ell_L = 2.402943130437406e\u22128 and ell_R = 6.770713038532898e\u22128 are the stationary reference decay lengths. Each colored point is one of the ten training initializations; filled and open circles denote A and B. Horizontal offsets separate points and have no numerical meaning. Black squares and bars show the arithmetic mean and one sample standard deviation across runs. The ordinate is 100 times the PINN\u2013FEM RMS discrepancy divided by the same run\u2019s FEM RMS norm for that field and region. Each regional RMS uses its own physical quadrature measure. The cores are nested subsets of the domain; their values are separate local comparisons, not additive global-error contributions. The vertical scale is shared across the three columns of each row.",
+  "source": {
+    "path": "original_workspace/revision_work/full_state/results/full_state_per_run.csv",
+    "sha256": "1bdc8228d256a2f0b11d588ea4f611d3e1ced8566b403bc10282544ec81bdbe5"
+  },
+  "reference_statistics": {
+    "path": "original_workspace/revision_work/full_state/results/full_state_group_statistics.csv",
+    "sha256": "e04fbad8225895ab51649c4f73b0ed3057fbd1bab2bf51cfc6ba9e471afeafff"
+  },
+  "metric": "relative_fem_percent; 100*rms_error/fem_rms, separately for each run/field/region",
+  "statistical_unit": "one independent training initialization; ten per case",
+  "summary": "arithmetic mean and sample standard deviation (ddof=1); no confidence intervals",
+  "region_definitions": {
+    "all": "0<x<1, 0<tau<1",
+    "left_core": "x<8*ell_left, 0<tau<1",
+    "right_core": "1-x<8*ell_right, 0<tau<1"
+  },
+  "stationary_reference_lengths": {
+    "ell_left": 2.402943130437406e-08,
+    "ell_right": 6.770713038532898e-08
+  },
+  "regional_normalization": "Each RMS is divided by its own physical quadrature measure before taking the square root.",
+  "region_relationship": "Cores are nested subsets of the full domain; panels are separate comparisons, not additive contributions.",
+  "seeds": [
+    150001,
+    151001,
+    152001,
+    153001,
+    154001,
+    155001,
+    156001,
+    157001,
+    158001,
+    159001
+  ],
+  "point_count": 180,
+  "group_count": 18,
+  "display": {
+    "width_inches": 7.1,
+    "height_inches": 6.15,
+    "body_font_pt": 9.5,
+    "tick_font_pt": 9.0,
+    "palette_source": "high_re_fast_solver/high_re_plotting_v11.py FIELD_COLORS",
+    "field_colors": {
+      "density": "#16803b",
+      "velocity": "#d62728",
+      "temperature": "#185adb"
+    },
+    "row_shared_y_limits": {
+      "density": [
+        0.0,
+        0.6000000000000001
+      ],
+      "velocity": [
+        0.0,
+        0.8
+      ],
+      "temperature": [
+        0.0,
+        0.2
+      ]
+    },
+    "point_offsets": "Equally spaced by ascending seed; display-only, no RNG or data selection",
+    "summary_x_offset": 0.36
+  },
+  "checks": {
+    "max_mean_abs_difference_from_existing_statistics": 0.0,
+    "max_sample_sd_abs_difference_from_existing_statistics": 0.0,
+    "max_relative_metric_reconstruction_abs_difference": 0.0,
+    "all_groups_exactly_ten_prespecified_seeds": true
+  },
+  "summaries": [
+    {
+      "case": "A",
+      "variable": "density",
+      "region": "all",
+      "n": 10,
+      "mean_relative_fem_percent": 0.030174108926969166,
+      "sample_sd_relative_fem_percent": 0.0075414866244231755,
+      "region_measure": 1.0
+    },
+    {
+      "case": "A",
+      "variable": "density",
+      "region": "left_core",
+      "n": 10,
+      "mean_relative_fem_percent": 0.017150164843954513,
+      "sample_sd_relative_fem_percent": 0.003528835058724131,
+      "region_measure": 1.922354504349925e-07
+    },
+    {
+      "case": "A",
+      "variable": "density",
+      "region": "right_core",
+      "n": 10,
+      "mean_relative_fem_percent": 0.061303515812905864,
+      "sample_sd_relative_fem_percent": 0.013958201897914245,
+      "region_measure": 5.416570431071577e-07
+    },
+    {
+      "case": "A",
+      "variable": "velocity",
+      "region": "all",
+      "n": 10,
+      "mean_relative_fem_percent": 0.05748522712405494,
+      "sample_sd_relative_fem_percent": 0.017454601163259267,
+      "region_measure": 1.0
+    },
+    {
+      "case": "A",
+      "variable": "velocity",
+      "region": "left_core",
+      "n": 10,
+      "mean_relative_fem_percent": 0.018794260480947515,
+      "sample_sd_relative_fem_percent": 0.003795435926200886,
+      "region_measure": 1.922354504349925e-07
+    },
+    {
+      "case": "A",
+      "variable": "velocity",
+      "region": "right_core",
+      "n": 10,
+      "mean_relative_fem_percent": 0.09280582283434288,
+      "sample_sd_relative_fem_percent": 0.031116969853899203,
+      "region_measure": 5.416570431071577e-07
+    },
+    {
+      "case": "A",
+      "variable": "temperature",
+      "region": "all",
+      "n": 10,
+      "mean_relative_fem_percent": 0.021059461583979457,
+      "sample_sd_relative_fem_percent": 0.0041763043263685845,
+      "region_measure": 1.0
+    },
+    {
+      "case": "A",
+      "variable": "temperature",
+      "region": "left_core",
+      "n": 10,
+      "mean_relative_fem_percent": 0.018175700780520453,
+      "sample_sd_relative_fem_percent": 0.005786539209683552,
+      "region_measure": 1.922354504349925e-07
+    },
+    {
+      "case": "A",
+      "variable": "temperature",
+      "region": "right_core",
+      "n": 10,
+      "mean_relative_fem_percent": 0.024261186050628165,
+      "sample_sd_relative_fem_percent": 0.004844799827204982,
+      "region_measure": 5.416570431071577e-07
+    },
+    {
+      "case": "B",
+      "variable": "density",
+      "region": "all",
+      "n": 10,
+      "mean_relative_fem_percent": 0.16611435010189676,
+      "sample_sd_relative_fem_percent": 0.018700235115757042,
+      "region_measure": 1.0
+    },
+    {
+      "case": "B",
+      "variable": "density",
+      "region": "left_core",
+      "n": 10,
+      "mean_relative_fem_percent": 0.09494519692445742,
+      "sample_sd_relative_fem_percent": 0.01691420286295488,
+      "region_measure": 1.922354504349925e-07
+    },
+    {
+      "case": "B",
+      "variable": "density",
+      "region": "right_core",
+      "n": 10,
+      "mean_relative_fem_percent": 0.3735016915372874,
+      "sample_sd_relative_fem_percent": 0.06251293061969304,
+      "region_measure": 5.416570431071577e-07
+    },
+    {
+      "case": "B",
+      "variable": "velocity",
+      "region": "all",
+      "n": 10,
+      "mean_relative_fem_percent": 0.26417170583668526,
+      "sample_sd_relative_fem_percent": 0.03435546380675074,
+      "region_measure": 1.0
+    },
+    {
+      "case": "B",
+      "variable": "velocity",
+      "region": "left_core",
+      "n": 10,
+      "mean_relative_fem_percent": 0.06295107597709004,
+      "sample_sd_relative_fem_percent": 0.011642358421269585,
+      "region_measure": 1.922354504349925e-07
+    },
+    {
+      "case": "B",
+      "variable": "velocity",
+      "region": "right_core",
+      "n": 10,
+      "mean_relative_fem_percent": 0.46149674116279193,
+      "sample_sd_relative_fem_percent": 0.08419021929953167,
+      "region_measure": 5.416570431071577e-07
+    },
+    {
+      "case": "B",
+      "variable": "temperature",
+      "region": "all",
+      "n": 10,
+      "mean_relative_fem_percent": 0.13091502207548583,
+      "sample_sd_relative_fem_percent": 0.0076378637310138674,
+      "region_measure": 1.0
+    },
+    {
+      "case": "B",
+      "variable": "temperature",
+      "region": "left_core",
+      "n": 10,
+      "mean_relative_fem_percent": 0.09690157602526135,
+      "sample_sd_relative_fem_percent": 0.019074636747399315,
+      "region_measure": 1.922354504349925e-07
+    },
+    {
+      "case": "B",
+      "variable": "temperature",
+      "region": "right_core",
+      "n": 10,
+      "mean_relative_fem_percent": 0.07014501770691466,
+      "sample_sd_relative_fem_percent": 0.010459748039778652,
+      "region_measure": 5.416570431071577e-07
+    }
+  ],
+  "artifacts": {
+    "pdf_sha256": "8d76d4a82be61824f658c05c8ba2dcc08738b6c32dfe08e69721e36e4fb95173",
+    "png_sha256": "b2260b35afb1ca7494ff8b619085e4c2a443c4e5d8bdd18e2e722dbec42db764",
+    "points_csv_sha256": "93059d072afd7194f5e8b13d5330c0345d3c90b55458d65b0530beaf47267de0"
+  }
+}

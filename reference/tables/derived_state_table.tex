@@ -1,0 +1,18 @@
+% Generated from full-precision, hash-checked source CSV files.
+\begin{table}[!htbp]
+\centering
+\caption{Global PINN--FEM discrepancies in derived physical quantities, reported as mean $\pm$ sample standard deviation over ten runs. Relative RMS is normalized by each run\textquotesingle s corresponding FEM quantity before averaging. Relative entries are in $10^{-2}\%$: 3.8 denotes $0.038\%$. Pressure, mass flux, and total energy density are defined in \eqref{eq:derived-quantities}.}
+\label{tab:derived-state}
+\begin{tabular*}{\linewidth}{l!{\extracolsep{\fill}}lD{.}{.}{3.3}@{\extracolsep{0pt}\,${}\pm{}$\,}D{.}{.}{2.3}!{\extracolsep{\fill}}D{.}{.}{2.2}@{\extracolsep{0pt}\,${}\pm{}$\,}D{.}{.}{1.2}}
+Case & Quantity and unit & \multicolumn{2}{c}{Dimensional RMS} & \multicolumn{2}{c}{\shortstack{Relative RMS\\($10^{-2}\%$)}} \\
+\midrule
+\starttabularbody
+A & $P$ (Pa) & 59 & 18 & 3.8 & 1.2 \\
+ & $J_m$ ($\mathrm{kg\,m^{-2}\,s^{-1}}$) & 0.122 & 0.021 & 4.12 & 0.71 \\
+ & $E_{\mathrm{tot}}$ ($\mathrm{J\,m^{-3}}$) & 134 & 34 & 3.19 & 0.82 \\
+\addlinespace
+B & $P$ (Pa) & 334 & 45 & 22.5 & 3.0 \\
+ & $J_m$ ($\mathrm{kg\,m^{-2}\,s^{-1}}$) & 0.428 & 0.039 & 13.8 & 1.3 \\
+ & $E_{\mathrm{tot}}$ ($\mathrm{J\,m^{-3}}$) & 749 & 97 & 18.5 & 2.4 \\
+\end{tabular*}
+\end{table}

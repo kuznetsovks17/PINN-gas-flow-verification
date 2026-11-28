@@ -1,0 +1,18 @@
+% Generated from full-precision, hash-checked source CSV files.
+\begin{table}[!htbp]
+\centering
+\caption{Complete-state PINN--FEM discrepancies at the recovered controls. RMS entries are mean $\pm$ sample standard deviation over ten runs. Dimensional errors and the largest sampled difference use the units shown beside each quantity. Relative RMS is normalized by each run\textquotesingle s FEM norm and reported in $10^{-2}\%$: an entry of 3.02 denotes $0.0302\%$. The last column is the largest absolute discrepancy on the common verification nodes over all ten runs.}
+\label{tab:full-state}
+\begin{tabular*}{\linewidth}{l!{\extracolsep{\fill}}lD{.}{.}{1.3}@{\extracolsep{0pt}\,${}\pm{}$\,}D{.}{.}{1.3}!{\extracolsep{\fill}}D{.}{.}{2.2}@{\extracolsep{0pt}\,${}\pm{}$\,}D{.}{.}{1.2}!{\extracolsep{\fill}}D{.}{.}{2.3}}
+Case & Quantity and unit & \multicolumn{2}{c}{Dimensional RMS} & \multicolumn{2}{c}{\shortstack{Relative RMS\\($10^{-2}\%$)}} & \multicolumn{1}{c}{\shortstack{Largest sampled\\difference}} \\
+\midrule
+\starttabularbody
+A & $\rho$ ($10^{-3}\,\mathrm{kg\,m^{-3}}$) & 0.48 & 0.12 & 3.02 & 0.75 & 3.39 \\
+ & $u$ ($\mathrm{m\,s^{-1}}$) & 0.106 & 0.032 & 5.7 & 1.7 & 0.638 \\
+ & $T$ (K) & 0.072 & 0.014 & 2.11 & 0.42 & 0.367 \\
+\addlinespace
+B & $\rho$ ($10^{-3}\,\mathrm{kg\,m^{-3}}$) & 2.57 & 0.29 & 16.6 & 1.9 & 10.3 \\
+ & $u$ ($\mathrm{m\,s^{-1}}$) & 0.532 & 0.069 & 26.4 & 3.4 & 2.46 \\
+ & $T$ (K) & 0.439 & 0.026 & 13.09 & 0.76 & 1.68 \\
+\end{tabular*}
+\end{table}

@@ -1,0 +1,102 @@
+{
+  "config": {
+    "dtype": "float64",
+    "Re": 50000000.0,
+    "Ma": 1.0,
+    "Sh": 1.0,
+    "rho_s": 2.0,
+    "T_ref": 343.0,
+    "cp_air": 1007.668,
+    "cv_air": 720.568,
+    "R_gas": 287.1,
+    "mu_air": 2.04336e-05,
+    "k_air": 0.0295064,
+    "startup_eps": 0.05,
+    "seed": 150001,
+    "bulk_scale": 0.04,
+    "wall_scale": 0.03,
+    "perpendicular_scale": 0.1,
+    "time_eps": 0.001,
+    "velocity_guess": 0.49,
+    "bulk_depth": 4,
+    "wall_depth": 3,
+    "bulk_width": 24,
+    "wall_width": 16,
+    "n_fourier": 0,
+    "target_scale": 0.025,
+    "target_split_seed": 150304,
+    "validation_fraction": 0.2,
+    "observation_times": [
+      0.1,
+      0.25,
+      0.5,
+      0.75,
+      1.0
+    ],
+    "chi": 1.3984356785202785,
+    "alpha_air": 1.464093332327711e-05,
+    "Pr": 0.6978243650462274,
+    "u_s": 371.09483016203285,
+    "X_phys": 1.3765753615509804,
+    "T_phys": 0.003709497545276823,
+    "Pe": 34891218.25231137,
+    "ell_left": 2.402943130437406e-08,
+    "mode_left": [
+      -1.6,
+      1.0,
+      -0.15413749674878946
+    ],
+    "C_left": [
+      [
+        -1.6,
+        0.1,
+        0.0
+      ],
+      [
+        1.0,
+        0.0,
+        0.0
+      ],
+      [
+        -0.15413749674878946,
+        0.0,
+        0.1
+      ]
+    ],
+    "ell_right": 6.770713038532898e-08,
+    "mode_right": [
+      -1.6410256410256412,
+      1.0,
+      1.7542279495355086
+    ],
+    "C_right": [
+      [
+        -1.6410256410256412,
+        0.1,
+        0.0
+      ],
+      [
+        1.0,
+        0.0,
+        0.0
+      ],
+      [
+        1.7542279495355086,
+        0.0,
+        0.1
+      ]
+    ],
+    "diffusivity": 5.009984419316023e-08,
+    "primary_variable": "pressure"
+  },
+  "parameters": 3661,
+  "dtype": "float64",
+  "all_hidden_layers_trainable": true,
+  "unknown_controls": [
+    "u(x,0)",
+    "u(1,tau)"
+  ],
+  "iteration": 500,
+  "continuous_tracking": true,
+  "seed": 150001
+}

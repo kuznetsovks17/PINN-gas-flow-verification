@@ -1,0 +1,37 @@
+{
+  "known_control_a_self_convergence.csv": {
+    "source": "revision_work/publication_revision/approved_saved_data_analysis/known_control_a_self_convergence.csv",
+    "sha256": "3337ad313799ba8f17a501c8c0945dfdddb0e0a09ef3ac93bc4beaf8b96f1eed",
+    "bytes": 2762
+  },
+  "full_state_group_statistics.csv": {
+    "source": "revision_work/publication_revision/visualization/data/full_state_group_statistics.csv",
+    "sha256": "e04fbad8225895ab51649c4f73b0ed3057fbd1bab2bf51cfc6ba9e471afeafff",
+    "bytes": 71173
+  },
+  "derived_state_metrics_summary.csv": {
+    "source": "revision_work/publication_revision/approved_saved_data_analysis/derived_state_metrics_summary.csv",
+    "sha256": "026770c6c238b91054e582cdf3d506d559e2eaae147ab14070a1333e8340e782",
+    "bytes": 2159
+  },
+  "full_state_refinements.csv": {
+    "source": "revision_work/full_state/results/full_state_refinements.csv",
+    "sha256": "b017e1a7574716d541b2d8f8f7975d4a3f5a67f032e11b75b92d81da4eaaa9f8",
+    "bytes": 18367
+  },
+  "targeted_check_metrics_A.csv": {
+    "source": "revision_work/numerics/results/A/targeted_check_metrics.csv",
+    "sha256": "96fb4473550c7514625593e9d73d6ef109077c98ce8fb587120bd88b673bb935",
+    "bytes": 5932
+  },
+  "targeted_check_metrics_B.csv": {
+    "source": "revision_work/numerics/results/B/targeted_check_metrics.csv",
+    "sha256": "baea5f365bc468635b5e0dbac7d6fde5643c65984796e5b9e0140a19107c1724",
+    "bytes": 5261
+  },
+  "complete_state_summary.csv": {
+    "source": "revision_work/publication_revision/analysis/complete_state_summary.csv",
+    "sha256": "8c2c8aeaad3abab63a63e36cf83bfb16131efe8ea33e192b3edb9112b7b63a14",
+    "bytes": 5922
+  }
+}

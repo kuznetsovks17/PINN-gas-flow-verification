@@ -1,0 +1,20 @@
+{
+  "date": "2026-11-28",
+  "passed": true,
+  "python": "3.12.9",
+  "numpy": "2.3.5",
+  "scipy": "1.17.0",
+  "python_sources_parsed": 25,
+  "command_interfaces_checked": 8,
+  "numeric_reference_comparisons": 149201,
+  "tables_byte_identical": 7,
+  "input_and_reference_files_preserved": 55,
+  "new_training_runs": 0,
+  "new_forward_PDE_solves": 0,
+  "figures_reproduced": 9,
+  "figure_formats": [
+    "png",
+    "pdf"
+  ],
+  "scientific_source_files_unchanged": true
+}

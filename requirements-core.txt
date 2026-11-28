@@ -1,0 +1,4 @@
+# Recorded numerical dependencies for the extension and argon experiments.
+# Use Python 3.12; the archived experiment interpreter was 3.12.14.
+numpy==2.3.5
+scipy==1.17.0

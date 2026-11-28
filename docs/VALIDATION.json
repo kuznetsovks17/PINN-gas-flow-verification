@@ -1,0 +1,39 @@
+{
+  "date": "2026-11-26",
+  "source_release": "JIIP-text-2026-11-26",
+  "compact_checks": {
+    "passed": true,
+    "python": "3.12.14",
+    "numpy": "2.3.5",
+    "scipy": "1.17.0",
+    "python_sources_parsed": 25,
+    "command_interfaces_checked": 8,
+    "numeric_reference_comparisons": 149201,
+    "tables_byte_identical": 7,
+    "input_and_reference_files_preserved": 55,
+    "new_training_runs": 0,
+    "new_forward_PDE_solves": 0
+  },
+  "rendered_figures": [
+    "boundary_velocity_changes",
+    "desired_temperatures",
+    "initial_controls_wall_cores",
+    "recovered_controls",
+    "state_ensemble",
+    "state_profiles_A",
+    "state_profiles_B",
+    "training_and_tracking",
+    "verification_points"
+  ],
+  "figure_formats": [
+    "pdf",
+    "png"
+  ],
+  "new_inverse_training_runs": 0,
+  "new_forward_PDE_solves": 0,
+  "hosted_GitHub_Actions_run": false,
+  "notes": [
+    "Validation was performed locally with the pinned dependencies.",
+    "The selected experiment source and original initialization arrays are unchanged; fresh numerical campaigns were not executed during packaging."
+  ]
+}

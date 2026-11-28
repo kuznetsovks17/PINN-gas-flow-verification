@@ -1,0 +1,348 @@
+{
+  "scope": "Saved-data postprocessing only; no new training or PDE solves.",
+  "control_A": {
+    "u0": {
+      "RMS_error_m_s": {
+        "n": 10,
+        "mean": 3.252805736102413,
+        "sample_sd": 0.01727593847941447,
+        "minimum": 3.2314263241622276,
+        "maximum": 3.279836545352659
+      },
+      "error_percent_of_generating_variation": {
+        "n": 10,
+        "mean": 101.21446674642615,
+        "sample_sd": 0.5375589698858478,
+        "minimum": 100.54922389012485,
+        "maximum": 102.05555876542456
+      },
+      "generating_variation_RMS_m_s": 3.213775501333922,
+      "integrated_sample_spread_m_s": 0.20081531468025413,
+      "ensemble_mean_control_RMS_error_m_s": 3.2472634105531006,
+      "constant_half_speed_closer_in_all_runs": true
+    },
+    "uR": {
+      "RMS_error_m_s": {
+        "n": 10,
+        "mean": 0.4565092287939443,
+        "sample_sd": 0.05566592974907654,
+        "minimum": 0.36667518684746037,
+        "maximum": 0.5475292969543409
+      },
+      "error_percent_of_generating_variation": {
+        "n": 10,
+        "mean": 8.742675141210672,
+        "sample_sd": 1.0660663783629662,
+        "minimum": 7.022250238881906,
+        "maximum": 10.485813805372013
+      },
+      "generating_variation_RMS_m_s": 5.221619486260902,
+      "integrated_sample_spread_m_s": 0.17851163221365657,
+      "ensemble_mean_control_RMS_error_m_s": 0.4272115864338908,
+      "constant_half_speed_closer_in_all_runs": false
+    }
+  },
+  "signed_core_velocity_changes": {
+    "A": {
+      "left": {
+        "discrepancy_RMS_m_s": {
+          "n": 10,
+          "mean": 0.03758515363591113,
+          "sample_sd": 0.009764144701607455,
+          "minimum": 0.018015177686636866,
+          "maximum": 0.05352455972628003
+        },
+        "PINN_change_RMS_m_s": {
+          "n": 10,
+          "mean": 0.7404614372557086,
+          "sample_sd": 0.07438967713321074,
+          "minimum": 0.5935305365197713,
+          "maximum": 0.8434457213705373
+        },
+        "FEM_change_RMS_m_s": {
+          "n": 10,
+          "mean": 0.7504384114185955,
+          "sample_sd": 0.06511022451757388,
+          "minimum": 0.6172193600375433,
+          "maximum": 0.8325461453821901
+        },
+        "PINN_signed_time_mean_m_s": {
+          "n": 10,
+          "mean": 0.6619782892427735,
+          "sample_sd": 0.07180654729692681,
+          "minimum": 0.5166920255298959,
+          "maximum": 0.7606485400799179
+        },
+        "FEM_signed_time_mean_m_s": {
+          "n": 10,
+          "mean": 0.6654114086919095,
+          "sample_sd": 0.06001437589533706,
+          "minimum": 0.5405637265365658,
+          "maximum": 0.7430174336535142
+        }
+      },
+      "right": {
+        "discrepancy_RMS_m_s": {
+          "n": 10,
+          "mean": 0.2041302171909926,
+          "sample_sd": 0.06769857251901008,
+          "minimum": 0.06980947820123896,
+          "maximum": 0.2801772796039055
+        },
+        "PINN_change_RMS_m_s": {
+          "n": 10,
+          "mean": 4.048091782502756,
+          "sample_sd": 0.053252997109634326,
+          "minimum": 3.981248808708433,
+          "maximum": 4.136730443453088
+        },
+        "FEM_change_RMS_m_s": {
+          "n": 10,
+          "mean": 4.047243406742274,
+          "sample_sd": 0.02824354888054677,
+          "minimum": 4.010914553240912,
+          "maximum": 4.090001931677801
+        },
+        "PINN_signed_time_mean_m_s": {
+          "n": 10,
+          "mean": 3.470214380026755,
+          "sample_sd": 0.06612789807678679,
+          "minimum": 3.38298969051807,
+          "maximum": 3.576807147992232
+        },
+        "FEM_signed_time_mean_m_s": {
+          "n": 10,
+          "mean": 3.39040144121185,
+          "sample_sd": 0.031724420518870096,
+          "minimum": 3.343961068078201,
+          "maximum": 3.4428415149721325
+        }
+      }
+    },
+    "B": {
+      "left": {
+        "discrepancy_RMS_m_s": {
+          "n": 10,
+          "mean": 0.12207901673259043,
+          "sample_sd": 0.02649362598909585,
+          "minimum": 0.08954632529875466,
+          "maximum": 0.17099238891874796
+        },
+        "PINN_change_RMS_m_s": {
+          "n": 10,
+          "mean": 4.749995421218954,
+          "sample_sd": 0.15496088215314158,
+          "minimum": 4.479194461181212,
+          "maximum": 4.9712974731426005
+        },
+        "FEM_change_RMS_m_s": {
+          "n": 10,
+          "mean": 4.683289054132202,
+          "sample_sd": 0.13343897170921035,
+          "minimum": 4.452197666719219,
+          "maximum": 4.879518555842344
+        },
+        "PINN_signed_time_mean_m_s": {
+          "n": 10,
+          "mean": 4.0895411815460685,
+          "sample_sd": 0.13471398543652374,
+          "minimum": 3.85224977785888,
+          "maximum": 4.300563543168032
+        },
+        "FEM_signed_time_mean_m_s": {
+          "n": 10,
+          "mean": 4.0507943930231205,
+          "sample_sd": 0.1230553571096264,
+          "minimum": 3.843564303491265,
+          "maximum": 4.265352648151038
+        }
+      },
+      "right": {
+        "discrepancy_RMS_m_s": {
+          "n": 10,
+          "mean": 1.2405081281520354,
+          "sample_sd": 0.22362218510240012,
+          "minimum": 0.9841963262915895,
+          "maximum": 1.5998191705794853
+        },
+        "PINN_change_RMS_m_s": {
+          "n": 10,
+          "mean": 0.7159843585886012,
+          "sample_sd": 0.2539128247589173,
+          "minimum": 0.39129490692284435,
+          "maximum": 1.2199808107183021
+        },
+        "FEM_change_RMS_m_s": {
+          "n": 10,
+          "mean": 1.2739988247651666,
+          "sample_sd": 0.1830278980956087,
+          "minimum": 1.0494772630015075,
+          "maximum": 1.556224917761202
+        },
+        "PINN_signed_time_mean_m_s": {
+          "n": 10,
+          "mean": 0.16775625503501188,
+          "sample_sd": 0.48551476915782066,
+          "minimum": -0.49602347364780935,
+          "maximum": 0.838424907616141
+        },
+        "FEM_signed_time_mean_m_s": {
+          "n": 10,
+          "mean": -0.9467688242424236,
+          "sample_sd": 0.26480573810705155,
+          "minimum": -1.3265060249270018,
+          "maximum": -0.6300214876144178
+        }
+      }
+    }
+  },
+  "paired_response": {
+    "target_increment_RMS_K": 0.12862500000005028,
+    "summary": {
+      "PINN": {
+        "alpha": {
+          "n": 10,
+          "mean": 0.711586613422071,
+          "sample_sd": 0.2487800176728542,
+          "minimum": 0.4172880577691428,
+          "maximum": 1.246152802207668
+        },
+        "pattern_error_RMS_K": {
+          "n": 10,
+          "mean": 0.09295174194248651,
+          "sample_sd": 0.03956745703527865,
+          "minimum": 0.06382134796356637,
+          "maximum": 0.19297488704020355
+        },
+        "eta": {
+          "n": 10,
+          "mean": 0.7226568858499529,
+          "sample_sd": 0.307618713588052,
+          "minimum": 0.496181519638806,
+          "maximum": 1.5002906669786444
+        },
+        "response_RMS_K": {
+          "n": 10,
+          "mean": 0.1230179728366593,
+          "sample_sd": 0.04614919220278956,
+          "minimum": 0.09261183098810383,
+          "maximum": 0.24885456371045853
+        },
+        "positive_projection_runs": 10
+      },
+      "FEM": {
+        "alpha": {
+          "n": 10,
+          "mean": 0.6288885567793727,
+          "sample_sd": 0.3465657785137347,
+          "minimum": 0.1311605858171271,
+          "maximum": 1.2061874061287934
+        },
+        "pattern_error_RMS_K": {
+          "n": 10,
+          "mean": 0.11168592532606943,
+          "sample_sd": 0.053018504617205496,
+          "minimum": 0.0717935180775723,
+          "maximum": 0.24452669587173056
+        },
+        "eta": {
+          "n": 10,
+          "mean": 0.8683065137105986,
+          "sample_sd": 0.4121943993561499,
+          "minimum": 0.5581614622160873,
+          "maximum": 1.901082183647308
+        },
+        "response_RMS_K": {
+          "n": 10,
+          "mean": 0.1253829259079485,
+          "sample_sd": 0.06278268264654079,
+          "minimum": 0.0772052829992292,
+          "maximum": 0.2883750779746139
+        },
+        "positive_projection_runs": 10
+      }
+    }
+  },
+  "tracking": {
+    "A": {
+      "PINN_tracking_RMS_K": {
+        "n": 10,
+        "mean": 0.6920313467398265,
+        "sample_sd": 0.0018416233889827663,
+        "minimum": 0.6881789164291611,
+        "maximum": 0.6939941632770324
+      },
+      "FEM_tracking_RMS_K": {
+        "n": 10,
+        "mean": 0.6917557202289906,
+        "sample_sd": 0.0018869822958970345,
+        "minimum": 0.6892247664547321,
+        "maximum": 0.6947457316910858
+      },
+      "PINN_FEM_discrepancy_RMS_K": {
+        "n": 10,
+        "mean": 0.07153425727659371,
+        "sample_sd": 0.01418437626564945,
+        "minimum": 0.05111153901855839,
+        "maximum": 0.09248681638403618
+      },
+      "mean_PINN_squared_tracking_K2": 0.478910437289574,
+      "mean_FEM_squared_tracking_K2": 0.4785291811014961,
+      "mean_squared_tracking_increase_percent": -0.07960907894085656,
+      "mean_tracking_RMS_increase_percent": -0.03982861645420721,
+      "mean_discrepancy_relative_to_8_575_K_percent": 0.8342187437503641
+    },
+    "B": {
+      "PINN_tracking_RMS_K": {
+        "n": 10,
+        "mean": 1.0782160301369852,
+        "sample_sd": 0.01833376711426392,
+        "minimum": 1.059289562064518,
+        "maximum": 1.1134524592888024
+      },
+      "FEM_tracking_RMS_K": {
+        "n": 10,
+        "mean": 1.4071136185804487,
+        "sample_sd": 0.030353485210501043,
+        "minimum": 1.3626606833205188,
+        "maximum": 1.4529686587728101
+      },
+      "PINN_FEM_discrepancy_RMS_K": {
+        "n": 10,
+        "mean": 0.4385712865409236,
+        "sample_sd": 0.025609585140949867,
+        "minimum": 0.40786536624590797,
+        "maximum": 0.4776200249913267
+      },
+      "mean_PINN_squared_tracking_K2": 1.1628523219593,
+      "mean_FEM_squared_tracking_K2": 1.980797936252546,
+      "mean_squared_tracking_increase_percent": 70.33959504978948,
+      "mean_tracking_RMS_increase_percent": 30.50386743013622,
+      "mean_discrepancy_relative_to_8_575_K_percent": 5.114533953830013
+    }
+  },
+  "existing_generating_controller_B_comparison": {
+    "tracking_B_RMS_K": 6.010171362370006,
+    "squared_tracking_B_K2": 36.12215980505253,
+    "reference": {
+      "source": "original_archive/archived-study/experiments/case_a/a_reference_1344_800.npz",
+      "elements": 1344,
+      "steps": 800,
+      "saved_time_levels": 41,
+      "known_initial_velocity": "0.5+0.02*sin(pi*x)^2*sin(6*pi*x)",
+      "known_right_velocity": "0.5-0.025*Physics.ramp(t)",
+      "type": "Existing admissible unoptimized Case-A generating controller, evaluated against target B."
+    },
+    "B_recovered_FEM_mean_RMS_K": 1.4071136185804487,
+    "mean_RMS_reduction_percent": 76.58779535987176,
+    "mean_squared_objective_reduction_percent": 94.51639119326558,
+    "all10_replays_improve_on_existing_controller": true
+  },
+  "interpretation": {
+    "core_change": "Net velocity change over the fixed eight-length reference core, interior minus wall; not wall shear or an asymptotic jump.",
+    "paired": "alpha is the signed projection; eta is relative RMS error of the complete requested pattern. Each seed pair is calculated before ensemble summaries.",
+    "control": "Between-run spread and generating-control discrepancy are distinct. No uniqueness or cause-of-recovery-error inference is made.",
+    "tracking": "Squared tracking objective change is distinct from temperature-field relative error.",
+    "baseline": "The existing Case-A generating controller is admissible and unoptimized for B. No optimality or constant-control comparison is implied."
+  }
+}

@@ -1,0 +1,44 @@
+{
+  "analysis_script_sha256": "ca642033c4d385014145659e676b5dc9b1a2c2f14006387b3f9e1a42fb71b2b3",
+  "input_provenance_sha256": "7d3be6d57b78442cf1e9ce6a7bdacc2e1662603fb5d8e0b62f1332fefcc7c194",
+  "new_training": 0,
+  "new_PDE_solves": 0,
+  "files": {
+    "case_A_control_errors.csv": {
+      "sha256": "d052de437f61260aab107570f56e150db7c5d84aec2e93a017d4d2a14cc0f9e0",
+      "bytes": 1858
+    },
+    "case_A_point_values.csv": {
+      "sha256": "4bfb824465f8391785a4bb163da5c1990c705eef1724317913b83b37e5417301",
+      "bytes": 1335
+    },
+    "control_A_plot.csv": {
+      "sha256": "df01cd7e28cbf6e264efe8da75e4153ed3892993bf07331500bb3979cb287682",
+      "bytes": 1121340
+    },
+    "core_velocity_change_metrics.csv": {
+      "sha256": "2f7817441754ab9e81f3ee86e5de75e1bf9c81b0fb46782103da641eac4c68dd",
+      "bytes": 5358
+    },
+    "core_velocity_change_plot.csv": {
+      "sha256": "82f1aa15a4c7ee3b37ceeef1317dd373710078403a47c4731eadf6107254a132",
+      "bytes": 982844
+    },
+    "core_velocity_change_quadrature.csv": {
+      "sha256": "ca725c7d84b8240bd31c59cdc46f9ac59ced42db8fff2445f2c56b1edee33281",
+      "bytes": 439652
+    },
+    "paired_response_per_run.csv": {
+      "sha256": "d9964aadec462eb45cd8be87c39740864d1b85bd3f7f7c0d7c71595a6526019a",
+      "bytes": 2277
+    },
+    "summary.json": {
+      "sha256": "aa59b3512144812a1698755996b5aab02497c186d90106f9c4712044193ec724",
+      "bytes": 11700
+    },
+    "tracking_per_run.csv": {
+      "sha256": "c17fde619c8fd327e6a8c3a60aaa25eb9f92531350799bbf09d3bfffcb5647fa",
+      "bytes": 2233
+    }
+  }
+}

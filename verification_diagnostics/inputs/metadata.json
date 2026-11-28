@@ -1,0 +1,500 @@
+{
+  "scope": "Saved-data extraction only; new_training=0 and new_PDE_solves=0.",
+  "physical": {
+    "u_s_m_s": 371.09483016203285,
+    "T_ref_K": 343.0,
+    "X_phys_m": 1.3765753615509804,
+    "T_phys_s": 0.003709497545276823,
+    "ell_left": 2.402943130437406e-08,
+    "ell_right": 6.770713038532898e-08,
+    "startup_eps": 0.05
+  },
+  "cases": [
+    "A",
+    "B"
+  ],
+  "seeds": [
+    150001,
+    151001,
+    152001,
+    153001,
+    154001,
+    155001,
+    156001,
+    157001,
+    158001,
+    159001
+  ],
+  "reference_core_widths": "8*ell_left and 8*ell_right; unchanged original A/B reference lengths.",
+  "core_position_order": [
+    "left_wall",
+    "left_core_edge",
+    "right_core_edge",
+    "right_wall"
+  ],
+  "core_array_order": [
+    "case",
+    "seed",
+    "time",
+    "position"
+  ],
+  "core_velocity_units": "m/s",
+  "temperature_array_order": [
+    "case",
+    "seed",
+    "quadrature_point"
+  ],
+  "temperature_units": "Dimensionless theta; multiply by T_ref_K.",
+  "paired_array_order": [
+    "seed",
+    "quadrature_point"
+  ],
+  "paired_labels": {
+    "base_case": "B",
+    "warmed_case": "B with +0.001 sin^2(pi*x)sin^2(pi*tau) in dimensionless target"
+  },
+  "physical_quadrature": "X[:,0]*X_phys_m and X[:,1]*T_phys_s; normalized physical weights sum to one. Unnormalized physical_weights have units m*s.",
+  "temporal_rule": "The same120times as the common space-time rule; wt is summed over all spatial nodes.",
+  "plot_times": "401uniform normalized times, used for display only; metric quadrature remains the common120time rule.",
+  "FEM_reconstruction": "Original41saved time levels, bilinear interpolation in normalized space and time.",
+  "wall_reconstruction_note": "The neural trial satisfies continuous boundary functions. FEM satisfies frozen controls/known data at saved times; linear saved-time reconstruction can cause small wall differences between those times.",
+  "baseline": {
+    "source": "original_archive/archived-study/experiments/case_a/a_reference_1344_800.npz",
+    "elements": 1344,
+    "steps": 800,
+    "saved_time_levels": 41,
+    "known_initial_velocity": "0.5+0.02*sin(pi*x)^2*sin(6*pi*x)",
+    "known_right_velocity": "0.5-0.025*Physics.ramp(t)",
+    "type": "Existing admissible unoptimized Case-A generating controller, evaluated against target B."
+  },
+  "checks": {
+    "known_data_and_control_exports": [
+      {
+        "case": "A",
+        "seed": 150001,
+        "dimensionless_checks": {
+          "neural_initial_export": 3.3306690738754696e-16,
+          "neural_right_export": 1.1102230246251565e-16,
+          "neural_known_left": 1.1102230246251565e-16,
+          "FEM_known_left_at_saved_times": 0.0,
+          "FEM_right_export_at_saved_times": 0.0,
+          "FEM_initial_export": 0.0,
+          "FEM_initial_temperature": 0.0,
+          "FEM_initial_density": 0.0,
+          "FEM_left_density": 0.0,
+          "FEM_left_temperature": 0.0,
+          "FEM_right_temperature": 0.0
+        },
+        "maximum_neural_FEM_left_wall_difference_on_plot_times_m_s": 0.011945614254130987,
+        "maximum_neural_FEM_right_wall_difference_on_plot_times_m_s": 0.01083031887873176
+      },
+      {
+        "case": "A",
+        "seed": 151001,
+        "dimensionless_checks": {
+          "neural_initial_export": 3.3306690738754696e-16,
+          "neural_right_export": 1.1102230246251565e-16,
+          "neural_known_left": 1.1102230246251565e-16,
+          "FEM_known_left_at_saved_times": 0.0,
+          "FEM_right_export_at_saved_times": 0.0,
+          "FEM_initial_export": 5.551115123125783e-17,
+          "FEM_initial_temperature": 0.0,
+          "FEM_initial_density": 0.0,
+          "FEM_left_density": 0.0,
+          "FEM_left_temperature": 0.0,
+          "FEM_right_temperature": 0.0
+        },
+        "maximum_neural_FEM_left_wall_difference_on_plot_times_m_s": 0.011945614254130987,
+        "maximum_neural_FEM_right_wall_difference_on_plot_times_m_s": 0.004772120362900978
+      },
+      {
+        "case": "A",
+        "seed": 152001,
+        "dimensionless_checks": {
+          "neural_initial_export": 2.220446049250313e-16,
+          "neural_right_export": 1.1102230246251565e-16,
+          "neural_known_left": 1.1102230246251565e-16,
+          "FEM_known_left_at_saved_times": 0.0,
+          "FEM_right_export_at_saved_times": 0.0,
+          "FEM_initial_export": 0.0,
+          "FEM_initial_temperature": 0.0,
+          "FEM_initial_density": 0.0,
+          "FEM_left_density": 0.0,
+          "FEM_left_temperature": 0.0,
+          "FEM_right_temperature": 0.0
+        },
+        "maximum_neural_FEM_left_wall_difference_on_plot_times_m_s": 0.011945614254130987,
+        "maximum_neural_FEM_right_wall_difference_on_plot_times_m_s": 0.00530222293400584
+      },
+      {
+        "case": "A",
+        "seed": 153001,
+        "dimensionless_checks": {
+          "neural_initial_export": 3.3306690738754696e-16,
+          "neural_right_export": 1.1102230246251565e-16,
+          "neural_known_left": 5.551115123125783e-17,
+          "FEM_known_left_at_saved_times": 0.0,
+          "FEM_right_export_at_saved_times": 0.0,
+          "FEM_initial_export": 5.551115123125783e-17,
+          "FEM_initial_temperature": 0.0,
+          "FEM_initial_density": 0.0,
+          "FEM_left_density": 0.0,
+          "FEM_left_temperature": 0.0,
+          "FEM_right_temperature": 0.0
+        },
+        "maximum_neural_FEM_left_wall_difference_on_plot_times_m_s": 0.011945614254130987,
+        "maximum_neural_FEM_right_wall_difference_on_plot_times_m_s": 0.02145501937096128
+      },
+      {
+        "case": "A",
+        "seed": 154001,
+        "dimensionless_checks": {
+          "neural_initial_export": 2.220446049250313e-16,
+          "neural_right_export": 1.1102230246251565e-16,
+          "neural_known_left": 1.1102230246251565e-16,
+          "FEM_known_left_at_saved_times": 0.0,
+          "FEM_right_export_at_saved_times": 0.0,
+          "FEM_initial_export": 0.0,
+          "FEM_initial_temperature": 0.0,
+          "FEM_initial_density": 0.0,
+          "FEM_left_density": 0.0,
+          "FEM_left_temperature": 0.0,
+          "FEM_right_temperature": 0.0
+        },
+        "maximum_neural_FEM_left_wall_difference_on_plot_times_m_s": 0.011945614254130987,
+        "maximum_neural_FEM_right_wall_difference_on_plot_times_m_s": 0.003391430482196256
+      },
+      {
+        "case": "A",
+        "seed": 155001,
+        "dimensionless_checks": {
+          "neural_initial_export": 3.3306690738754696e-16,
+          "neural_right_export": 1.1102230246251565e-16,
+          "neural_known_left": 5.551115123125783e-17,
+          "FEM_known_left_at_saved_times": 0.0,
+          "FEM_right_export_at_saved_times": 0.0,
+          "FEM_initial_export": 0.0,
+          "FEM_initial_temperature": 0.0,
+          "FEM_initial_density": 0.0,
+          "FEM_left_density": 0.0,
+          "FEM_left_temperature": 0.0,
+          "FEM_right_temperature": 0.0
+        },
+        "maximum_neural_FEM_left_wall_difference_on_plot_times_m_s": 0.011945614254130987,
+        "maximum_neural_FEM_right_wall_difference_on_plot_times_m_s": 0.006209234817816878
+      },
+      {
+        "case": "A",
+        "seed": 156001,
+        "dimensionless_checks": {
+          "neural_initial_export": 3.3306690738754696e-16,
+          "neural_right_export": 1.1102230246251565e-16,
+          "neural_known_left": 1.1102230246251565e-16,
+          "FEM_known_left_at_saved_times": 0.0,
+          "FEM_right_export_at_saved_times": 0.0,
+          "FEM_initial_export": 0.0,
+          "FEM_initial_temperature": 0.0,
+          "FEM_initial_density": 0.0,
+          "FEM_left_density": 0.0,
+          "FEM_left_temperature": 0.0,
+          "FEM_right_temperature": 0.0
+        },
+        "maximum_neural_FEM_left_wall_difference_on_plot_times_m_s": 0.011945614254130987,
+        "maximum_neural_FEM_right_wall_difference_on_plot_times_m_s": 0.010687988642189339
+      },
+      {
+        "case": "A",
+        "seed": 157001,
+        "dimensionless_checks": {
+          "neural_initial_export": 3.3306690738754696e-16,
+          "neural_right_export": 1.1102230246251565e-16,
+          "neural_known_left": 5.551115123125783e-17,
+          "FEM_known_left_at_saved_times": 0.0,
+          "FEM_right_export_at_saved_times": 0.0,
+          "FEM_initial_export": 0.0,
+          "FEM_initial_temperature": 0.0,
+          "FEM_initial_density": 0.0,
+          "FEM_left_density": 0.0,
+          "FEM_left_temperature": 0.0,
+          "FEM_right_temperature": 0.0
+        },
+        "maximum_neural_FEM_left_wall_difference_on_plot_times_m_s": 0.011945614254130987,
+        "maximum_neural_FEM_right_wall_difference_on_plot_times_m_s": 0.002852054381293101
+      },
+      {
+        "case": "A",
+        "seed": 158001,
+        "dimensionless_checks": {
+          "neural_initial_export": 3.3306690738754696e-16,
+          "neural_right_export": 1.1102230246251565e-16,
+          "neural_known_left": 1.1102230246251565e-16,
+          "FEM_known_left_at_saved_times": 0.0,
+          "FEM_right_export_at_saved_times": 0.0,
+          "FEM_initial_export": 0.0,
+          "FEM_initial_temperature": 0.0,
+          "FEM_initial_density": 0.0,
+          "FEM_left_density": 0.0,
+          "FEM_left_temperature": 0.0,
+          "FEM_right_temperature": 0.0
+        },
+        "maximum_neural_FEM_left_wall_difference_on_plot_times_m_s": 0.011945614254130987,
+        "maximum_neural_FEM_right_wall_difference_on_plot_times_m_s": 0.009717448710176768
+      },
+      {
+        "case": "A",
+        "seed": 159001,
+        "dimensionless_checks": {
+          "neural_initial_export": 2.220446049250313e-16,
+          "neural_right_export": 1.1102230246251565e-16,
+          "neural_known_left": 1.1102230246251565e-16,
+          "FEM_known_left_at_saved_times": 0.0,
+          "FEM_right_export_at_saved_times": 0.0,
+          "FEM_initial_export": 5.551115123125783e-17,
+          "FEM_initial_temperature": 0.0,
+          "FEM_initial_density": 0.0,
+          "FEM_left_density": 0.0,
+          "FEM_left_temperature": 0.0,
+          "FEM_right_temperature": 0.0
+        },
+        "maximum_neural_FEM_left_wall_difference_on_plot_times_m_s": 0.011945614254159409,
+        "maximum_neural_FEM_right_wall_difference_on_plot_times_m_s": 0.0019988485261990263
+      },
+      {
+        "case": "B",
+        "seed": 150001,
+        "dimensionless_checks": {
+          "neural_initial_export": 0.0,
+          "neural_right_export": 0.0,
+          "neural_known_left": 1.1102230246251565e-16,
+          "FEM_known_left_at_saved_times": 0.0,
+          "FEM_right_export_at_saved_times": 0.0,
+          "FEM_initial_export": 0.0,
+          "FEM_initial_temperature": 0.0,
+          "FEM_initial_density": 0.0,
+          "FEM_left_density": 0.0,
+          "FEM_left_temperature": 0.0,
+          "FEM_right_temperature": 0.0
+        },
+        "maximum_neural_FEM_left_wall_difference_on_plot_times_m_s": 0.011945614254159409,
+        "maximum_neural_FEM_right_wall_difference_on_plot_times_m_s": 0.006340811467396179
+      },
+      {
+        "case": "B",
+        "seed": 151001,
+        "dimensionless_checks": {
+          "neural_initial_export": 0.0,
+          "neural_right_export": 0.0,
+          "neural_known_left": 1.1102230246251565e-16,
+          "FEM_known_left_at_saved_times": 0.0,
+          "FEM_right_export_at_saved_times": 0.0,
+          "FEM_initial_export": 0.0,
+          "FEM_initial_temperature": 0.0,
+          "FEM_initial_density": 0.0,
+          "FEM_left_density": 0.0,
+          "FEM_left_temperature": 0.0,
+          "FEM_right_temperature": 0.0
+        },
+        "maximum_neural_FEM_left_wall_difference_on_plot_times_m_s": 0.011945614254130987,
+        "maximum_neural_FEM_right_wall_difference_on_plot_times_m_s": 0.0072370380939901224
+      },
+      {
+        "case": "B",
+        "seed": 152001,
+        "dimensionless_checks": {
+          "neural_initial_export": 0.0,
+          "neural_right_export": 0.0,
+          "neural_known_left": 1.1102230246251565e-16,
+          "FEM_known_left_at_saved_times": 0.0,
+          "FEM_right_export_at_saved_times": 0.0,
+          "FEM_initial_export": 0.0,
+          "FEM_initial_temperature": 0.0,
+          "FEM_initial_density": 0.0,
+          "FEM_left_density": 0.0,
+          "FEM_left_temperature": 0.0,
+          "FEM_right_temperature": 0.0
+        },
+        "maximum_neural_FEM_left_wall_difference_on_plot_times_m_s": 0.011945614254130987,
+        "maximum_neural_FEM_right_wall_difference_on_plot_times_m_s": 0.005654944370604653
+      },
+      {
+        "case": "B",
+        "seed": 153001,
+        "dimensionless_checks": {
+          "neural_initial_export": 0.0,
+          "neural_right_export": 0.0,
+          "neural_known_left": 1.1102230246251565e-16,
+          "FEM_known_left_at_saved_times": 0.0,
+          "FEM_right_export_at_saved_times": 0.0,
+          "FEM_initial_export": 0.0,
+          "FEM_initial_temperature": 0.0,
+          "FEM_initial_density": 0.0,
+          "FEM_left_density": 0.0,
+          "FEM_left_temperature": 0.0,
+          "FEM_right_temperature": 0.0
+        },
+        "maximum_neural_FEM_left_wall_difference_on_plot_times_m_s": 0.011945614254130987,
+        "maximum_neural_FEM_right_wall_difference_on_plot_times_m_s": 0.004630125674793817
+      },
+      {
+        "case": "B",
+        "seed": 154001,
+        "dimensionless_checks": {
+          "neural_initial_export": 0.0,
+          "neural_right_export": 0.0,
+          "neural_known_left": 1.1102230246251565e-16,
+          "FEM_known_left_at_saved_times": 0.0,
+          "FEM_right_export_at_saved_times": 0.0,
+          "FEM_initial_export": 0.0,
+          "FEM_initial_temperature": 0.0,
+          "FEM_initial_density": 0.0,
+          "FEM_left_density": 0.0,
+          "FEM_left_temperature": 0.0,
+          "FEM_right_temperature": 0.0
+        },
+        "maximum_neural_FEM_left_wall_difference_on_plot_times_m_s": 0.011945614254130987,
+        "maximum_neural_FEM_right_wall_difference_on_plot_times_m_s": 0.005925909124698592
+      },
+      {
+        "case": "B",
+        "seed": 155001,
+        "dimensionless_checks": {
+          "neural_initial_export": 0.0,
+          "neural_right_export": 0.0,
+          "neural_known_left": 1.1102230246251565e-16,
+          "FEM_known_left_at_saved_times": 0.0,
+          "FEM_right_export_at_saved_times": 0.0,
+          "FEM_initial_export": 0.0,
+          "FEM_initial_temperature": 0.0,
+          "FEM_initial_density": 0.0,
+          "FEM_left_density": 0.0,
+          "FEM_left_temperature": 0.0,
+          "FEM_right_temperature": 0.0
+        },
+        "maximum_neural_FEM_left_wall_difference_on_plot_times_m_s": 0.011945614254159409,
+        "maximum_neural_FEM_right_wall_difference_on_plot_times_m_s": 0.004664157049546702
+      },
+      {
+        "case": "B",
+        "seed": 156001,
+        "dimensionless_checks": {
+          "neural_initial_export": 0.0,
+          "neural_right_export": 0.0,
+          "neural_known_left": 1.1102230246251565e-16,
+          "FEM_known_left_at_saved_times": 0.0,
+          "FEM_right_export_at_saved_times": 0.0,
+          "FEM_initial_export": 0.0,
+          "FEM_initial_temperature": 0.0,
+          "FEM_initial_density": 0.0,
+          "FEM_left_density": 0.0,
+          "FEM_left_temperature": 0.0,
+          "FEM_right_temperature": 0.0
+        },
+        "maximum_neural_FEM_left_wall_difference_on_plot_times_m_s": 0.011945614254130987,
+        "maximum_neural_FEM_right_wall_difference_on_plot_times_m_s": 0.005305511851787514
+      },
+      {
+        "case": "B",
+        "seed": 157001,
+        "dimensionless_checks": {
+          "neural_initial_export": 0.0,
+          "neural_right_export": 0.0,
+          "neural_known_left": 1.1102230246251565e-16,
+          "FEM_known_left_at_saved_times": 0.0,
+          "FEM_right_export_at_saved_times": 0.0,
+          "FEM_initial_export": 0.0,
+          "FEM_initial_temperature": 0.0,
+          "FEM_initial_density": 0.0,
+          "FEM_left_density": 0.0,
+          "FEM_left_temperature": 0.0,
+          "FEM_right_temperature": 0.0
+        },
+        "maximum_neural_FEM_left_wall_difference_on_plot_times_m_s": 0.011945614254159409,
+        "maximum_neural_FEM_right_wall_difference_on_plot_times_m_s": 0.005508372515123483
+      },
+      {
+        "case": "B",
+        "seed": 158001,
+        "dimensionless_checks": {
+          "neural_initial_export": 0.0,
+          "neural_right_export": 0.0,
+          "neural_known_left": 1.1102230246251565e-16,
+          "FEM_known_left_at_saved_times": 0.0,
+          "FEM_right_export_at_saved_times": 0.0,
+          "FEM_initial_export": 0.0,
+          "FEM_initial_temperature": 0.0,
+          "FEM_initial_density": 0.0,
+          "FEM_left_density": 0.0,
+          "FEM_left_temperature": 0.0,
+          "FEM_right_temperature": 0.0
+        },
+        "maximum_neural_FEM_left_wall_difference_on_plot_times_m_s": 0.011945614254130987,
+        "maximum_neural_FEM_right_wall_difference_on_plot_times_m_s": 0.0066694973427559034
+      },
+      {
+        "case": "B",
+        "seed": 159001,
+        "dimensionless_checks": {
+          "neural_initial_export": 0.0,
+          "neural_right_export": 0.0,
+          "neural_known_left": 1.1102230246251565e-16,
+          "FEM_known_left_at_saved_times": 0.0,
+          "FEM_right_export_at_saved_times": 0.0,
+          "FEM_initial_export": 0.0,
+          "FEM_initial_temperature": 0.0,
+          "FEM_initial_density": 0.0,
+          "FEM_left_density": 0.0,
+          "FEM_left_temperature": 0.0,
+          "FEM_right_temperature": 0.0
+        },
+        "maximum_neural_FEM_left_wall_difference_on_plot_times_m_s": 0.011945614254130987,
+        "maximum_neural_FEM_right_wall_difference_on_plot_times_m_s": 0.005659738921877988
+      }
+    ],
+    "existing_profile_endpoints": [
+      {
+        "case": "A",
+        "side": "left",
+        "seed": 150001,
+        "tau": 0.49718245836551855,
+        "maximum_difference_from_existing_profile_m_s": 0.0,
+        "wall_PINN_m_s": 181.1803627221604,
+        "edge_PINN_m_s": 181.73075576994643,
+        "wall_FEM_m_s": 181.1803623864664,
+        "edge_FEM_m_s": 181.72869379346548
+      },
+      {
+        "case": "A",
+        "side": "right",
+        "seed": 150001,
+        "tau": 0.49718245836551855,
+        "maximum_difference_from_existing_profile_m_s": 0.0,
+        "wall_PINN_m_s": 181.69575944205147,
+        "edge_PINN_m_s": 185.0369917161041,
+        "wall_FEM_m_s": 181.69544862868074,
+        "edge_FEM_m_s": 184.87741271954556
+      },
+      {
+        "case": "B",
+        "side": "left",
+        "seed": 150001,
+        "tau": 0.49718245836551855,
+        "maximum_difference_from_existing_profile_m_s": 2.842170943040401e-14,
+        "wall_PINN_m_s": 181.18036272216037,
+        "edge_PINN_m_s": 185.086469056553,
+        "wall_FEM_m_s": 181.1803623864664,
+        "edge_FEM_m_s": 185.07081330997372
+      },
+      {
+        "case": "B",
+        "side": "right",
+        "seed": 150001,
+        "tau": 0.49718245836551855,
+        "maximum_difference_from_existing_profile_m_s": 0.0,
+        "wall_PINN_m_s": 215.84819926704893,
+        "edge_PINN_m_s": 216.24852563525332,
+        "wall_FEM_m_s": 215.8499250964794,
+        "edge_FEM_m_s": 214.3118728496469
+      }
+    ]
+  }
+}
